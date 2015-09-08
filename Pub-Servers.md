@@ -1,8 +1,13 @@
 This is an informal registry of pub servers. Ping the pub-owners for an invite.
 
-- [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
+## active
+
 - [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
   ping me if this invite doesn't work: 
 `176.58.117.63:8008:@J+0DGLgRn8H5tVLCcRUfN7NfUcTGEZKqML3krEOJjDY=.ed25519~ehmZ6O8yoh6rMSGwISC8iMJjPTlp/Q0EODWi+EYNA+w=`
+
+## inactive
+
+- [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
 - [pub.dinosaur.is](http://pub.dinosaur.is), run by mikey@enspiral.com (ahdinosaur on freenode)
 - [sbot-pub.ontheshouldersofmany.com](http://sbot-pub.ontheshouldersofmany.com:8008) is run by sam@devacademy.co.nz. This is an experimental Dokku deploy so it might not be super reliable at the moment.
