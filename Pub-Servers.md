@@ -1,4 +1,6 @@
-This is an informal registry of pub servers. Ping the pub-owners for an invite.
+This is an informal registry of pub servers.
+Ping the pub-owners for an invite, if one is not listed here.
+You can add a pub by opening an issue on the repo.
 
 ## active
 
