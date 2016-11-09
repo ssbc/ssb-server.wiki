@@ -6,7 +6,7 @@ You can add a pub by opening an issue on the repo.
 
 - [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 - [pub.mixmix.io](http://pub.mixmix.io), run my mix@enspiral.com
-`188.166.252.233:8008:@uRECWB4KIeKoNMis2UYWyB2aQPvWmS3OePQvBj2zClg=.ed25519~1nAnrU9LyFIEQrq7o33yTyw/eJ8B9wWFdcJ03D0YZK8=`
+`pub.mixmix.io:8008:@uRECWB4KIeKoNMis2UYWyB2aQPvWmS3OePQvBj2zClg=.ed25519~1oc9n5VVI8CrdVZR4er10BRoiOKbbsYWX0NSZ92sjjc=`
 
 ## inactive
 
