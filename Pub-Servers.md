@@ -6,9 +6,11 @@ You can add a pub by opening an issue on the repo.
 
 - [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 - [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
-`pub.mixmix.io:8008:@uRECWB4KIeKoNMis2UYWyB2aQPvWmS3OePQvBj2zClg=.ed25519~1oc9n5VVI8CrdVZR4er10BRoiOKbbsYWX0NSZ92sjjc=`
+`pub.mixmix.io:8008:@uRECWB4KIeKoNMis2UYWyB2aQPvWmS3OePQvBj2zClg=.ed25519~gq+n8AXMdhzwnGWZxWitgczTkbr70drnbEaOi3Noo5M=`
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~+rTDrTguYyRZU8iTcceE0E6PjTVFopENjJgF0F585yI=`
+- [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
+
 
 ## inactive
 
