@@ -15,7 +15,7 @@ You can add a pub by opening an issue on the repo.
 - [dev.kemitchell.com](http://dev.kemitchell.com), run by kyle@kemitchell.com (kemitchell on SSB and on IRC)
 - [198.211.122.115/](http://198.211.122.115/), run by andre@staltz.com
 - [94.237.35.82/](http://94.237.35.82/), run by andre@staltz.com
-
+- [355ij5sv346bpih2.onion](http://355ij5sv346bpih2.onion:8080) run by arj03@protonmail.ch
 
 ## inactive
 
