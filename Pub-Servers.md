@@ -13,6 +13,8 @@ You can add a pub by opening an issue on the repo.
 - [pub.doge.haus](http://pub.doge.haus), run by jake@doge.haus
 `pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~r9/izCRmOyMVuKPynuyab/AOwXNX0ZDqQQFBO1M4MEo=`
 - [dev.kemitchell.com](http://dev.kemitchell.com), run by kyle@kemitchell.com (kemitchell on SSB and on IRC)
+- [http://198.211.122.115/](http://198.211.122.115/), run by andre@staltz.com
+- [http://94.237.35.82/](http://94.237.35.82/), run by andre@staltz.com
 
 
 ## inactive
