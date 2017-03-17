@@ -12,6 +12,7 @@ You can add a pub by opening an issue on the repo.
 - [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
 - pub.doge.haus, run by jake@doge.haus
 `pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~r9/izCRmOyMVuKPynuyab/AOwXNX0ZDqQQFBO1M4MEo=`
+- [dev.kemitchell.com], run by kyle@kemitchell.com (kemitchell on SSB and on IRC)
 
 
 ## inactive
