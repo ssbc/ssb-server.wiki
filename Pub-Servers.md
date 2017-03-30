@@ -1,25 +1,37 @@
 This is an informal registry of pub servers.
 
-Ping the pub-owners for an invite, if one is not listed here.
-
 You can add a pub by opening an issue on the repo.
+
+If the pub is marked by these labels, then it is also a website which gives out invite codes!
 
 - :sparkles: = uses [easy-ssb-pub](https://github.com/staltz/easy-ssb-pub)
 - :globe_with_meridians: = Pub has a page where anyone can get freely request a fresh invitation.
- 
-## active
 
-- [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
+Otherwise you'll need to message the pub-owners for an invite, if one is not listed here.
+ 
+## pub has website which gives out invites
+
+- :sparkles: :globe_with_meridians: [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
+- :sparkles: :globe_with_meridians: [198.211.122.115/](http://198.211.122.115/), run by andre@staltz.com
+- :sparkles: :globe_with_meridians: [94.237.35.82/](http://94.237.35.82/), run by andre@staltz.com
+
+## pubs with reusable invite codes
+
+just paste the invite code shown into patchwork.
+
 - [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
 `pub.mixmix.io:8008:@uRECWB4KIeKoNMis2UYWyB2aQPvWmS3OePQvBj2zClg=.ed25519~gq+n8AXMdhzwnGWZxWitgczTkbr70drnbEaOi3Noo5M=`
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~+rTDrTguYyRZU8iTcceE0E6PjTVFopENjJgF0F585yI=`
-- :sparkles: :globe_with_meridians: [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
 - [pub.doge.haus](http://pub.doge.haus), run by jake@doge.haus
 `pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~r9/izCRmOyMVuKPynuyab/AOwXNX0ZDqQQFBO1M4MEo=`
+
+## other pubs
+
+you'll need to contact the owners of these pubs for an invite.
+
+- [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 - [dev.kemitchell.com](http://dev.kemitchell.com), run by kyle@kemitchell.com (kemitchell on SSB and on IRC)
-- :sparkles: :globe_with_meridians: [198.211.122.115/](http://198.211.122.115/), run by andre@staltz.com
-- :sparkles: :globe_with_meridians: [94.237.35.82/](http://94.237.35.82/), run by andre@staltz.com
 - [355ij5sv346bpih2.onion](http://355ij5sv346bpih2.onion:8080) run by arj03@protonmail.ch
 
 ## inactive
