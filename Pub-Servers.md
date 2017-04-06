@@ -24,7 +24,7 @@ just paste the invite code shown into patchwork.
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~+rTDrTguYyRZU8iTcceE0E6PjTVFopENjJgF0F585yI=`
 - [pub.doge.haus](http://pub.doge.haus), run by jake@doge.haus
-`pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~r9/izCRmOyMVuKPynuyab/AOwXNX0ZDqQQFBO1M4MEo=`
+`pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~ZnWdvbLNzL/hu2QV4a1fj8zgvEHV1PgQBnFGl46uFNg=`
 
 ## other pubs
 
