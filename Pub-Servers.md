@@ -22,7 +22,7 @@ just paste the invite code shown into patchwork.
 - [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
 `pub.mixmix.io:8008:@uRECWB4KIeKoNMis2UYWyB2aQPvWmS3OePQvBj2zClg=.ed25519~gq+n8AXMdhzwnGWZxWitgczTkbr70drnbEaOi3Noo5M=`
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
-`ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~+rTDrTguYyRZU8iTcceE0E6PjTVFopENjJgF0F585yI=`
+`ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~cD8zmgNwupTM8g96MNqjfldgMmWXmR0iRHDRL+kobdw=`
 - [pub.doge.haus](http://pub.doge.haus), run by jake@doge.haus
 `pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~ZnWdvbLNzL/hu2QV4a1fj8zgvEHV1PgQBnFGl46uFNg=`
 
