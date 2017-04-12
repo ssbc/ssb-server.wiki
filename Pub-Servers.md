@@ -11,7 +11,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
  
 ## pub has website which gives out invites
 
-- :sparkles: :globe_with_meridians: [down for maintenance] [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
+- :sparkles: :globe_with_meridians: [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
 - :sparkles: :globe_with_meridians: [198.211.122.115/](http://198.211.122.115/), run by andre@staltz.com
 - :sparkles: :globe_with_meridians: [94.237.35.82/](http://94.237.35.82/), run by andre@staltz.com
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
