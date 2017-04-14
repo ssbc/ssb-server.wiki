@@ -16,6 +16,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [94.237.35.82/](http://94.237.35.82/), run by andre@staltz.com
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
+- :sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
 
 ## pubs with reusable invite codes
 
@@ -27,9 +28,10 @@ just paste the invite code shown into patchwork.
 `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~NMJvRYIGDSwyPyER8E1q6rHHpY/AWEMSebtXAFgsHl4=`
 - [pub.doge.haus](http://pub.doge.haus), run by jake@doge.haus
 `pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~ZnWdvbLNzL/hu2QV4a1fj8zgvEHV1PgQBnFGl46uFNg=`
+- [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
+`ssbagents.southcentralus.cloudapp.azure.com:8008:@9WWopzkhX12W0PQIN9mTQA7wnBlrhdvT44DHXWyMMTI=.ed25519~OJ2Mftn10kMXunL8de56bCAK/9exRovr2SAK4MgrbBc=`
 - [pub.lua.cz](http://pub.lua.cz), run by @rFgDtlYiyymSD4U96Av3pIil8xBj6afLXr87caoqAyo=.ed25519
 `pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=`
-  
    `pub.lua.cz` has an experimental (opt-in) policy: After you use it and get some real people (not bots like the pub) follow you, please unfollow the pub. It will still store feeds you're interested in, but you'll no longer see feeds of other, unrelated people the pub follows. This is to gather experimental data on lessening reliance on public-invite pubs. Thanks.
 
 ## other pubs
