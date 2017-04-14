@@ -29,7 +29,7 @@ just paste the invite code shown into patchwork.
 - [pub.doge.haus](http://pub.doge.haus), run by jake@doge.haus
 `pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~ZnWdvbLNzL/hu2QV4a1fj8zgvEHV1PgQBnFGl46uFNg=`
 - [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
-`ssbagents.southcentralus.cloudapp.azure.com:8008:@9WWopzkhX12W0PQIN9mTQA7wnBlrhdvT44DHXWyMMTI=.ed25519~OJ2Mftn10kMXunL8de56bCAK/9exRovr2SAK4MgrbBc=`
+`ssbagents.southcentralus.cloudapp.azure.com:8008:@9WWopzkhX12W0PQIN9mTQA7wnBlrhdvT44DHXWyMMTI=.ed25519~rcDbhuomva6EP8qNS5Sr3Y/Vs8hQG/zK6N+unJRQle0=`
 - [pub.lua.cz](http://pub.lua.cz), run by @rFgDtlYiyymSD4U96Av3pIil8xBj6afLXr87caoqAyo=.ed25519
 `pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=`
    `pub.lua.cz` has an experimental (opt-in) policy: After you use it and get some real people (not bots like the pub) follow you, please unfollow the pub. It will still store feeds you're interested in, but you'll no longer see feeds of other, unrelated people the pub follows. This is to gather experimental data on lessening reliance on public-invite pubs. Thanks.
