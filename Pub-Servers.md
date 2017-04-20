@@ -16,6 +16,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [94.237.35.82/](http://94.237.35.82/), run by andre@staltz.com
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
+- :sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
 
 ## pubs with reusable invite codes
 
@@ -42,6 +43,3 @@ you'll need to contact the owners of these pubs for an invite.
 
 - [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
 - [pub.dinosaur.is](http://pub.dinosaur.is), run by mikey@enspiral.com (ahdinosaur on freenode)
-- ~:sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com) forked log at seq 9
-- [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
-`ssbagents.southcentralus.cloudapp.azure.com:8008:@9WWopzkhX12W0PQIN9mTQA7wnBlrhdvT44DHXWyMMTI=.ed25519~rcDbhuomva6EP8qNS5Sr3Y/Vs8hQG/zK6N+unJRQle0=` forked log at seq 9
