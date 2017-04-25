@@ -1,6 +1,4 @@
-This is an informal registry of pub servers.
-
-You can add a pub by opening an issue on the repo.
+This is an informal registry of pub servers. Please add your own pub if you start one!
 
 If the pub is marked by these labels, then it is also a website which gives out invite codes!
 
