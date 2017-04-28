@@ -16,7 +16,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [198.211.122.115/](http://198.211.122.115/), run by andre@staltz.com
 - :sparkles: :globe_with_meridians: [94.237.35.82/](http://94.237.35.82/), run by andre@staltz.com
 - :sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
-
+- :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
 
 ## pubs with reusable invite codes
 
