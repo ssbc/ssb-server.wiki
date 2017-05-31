@@ -31,6 +31,8 @@ just paste the invite code shown into patchwork.
 `pub.doge.haus:8008:@7nTbqZVRYRo7FokY8BBYGpXvvveRPb4u+G1vunRmNn4=.ed25519~ZnWdvbLNzL/hu2QV4a1fj8zgvEHV1PgQBnFGl46uFNg=`
 - [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
 `pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=` 
+- [pub.hacky.af](http://pub.hacky.af), run by [@coryzibell]
+'pub.hacky.af:30434:@VqbBx7dr72FQwO5ztq4FULpareSMFSwegY1Ruh7XpjA=.ed25519~fvs5DS7+n+WL0TjLCIZNBLgkLrI7JR8oP6zo0lp/+tc='
 
 ## other pubs
 
