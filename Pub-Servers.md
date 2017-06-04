@@ -18,7 +18,8 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
 - :sparkles: :globe_with_meridians: [yesthatssb.me](http://yesthatssb.me/), run by [@dmamills](https://github.com/dmamills)
 - :sparkles: :globe_with_meridians: [ssb-pub.solvingmaz.es](https://ssb-pub.solvingmaz.es/), run by [@pelag0s](https://github.com/pelag0s)
-- :sparkles: :globe_with_meridians: [pub.tshirt.horse](https://pub.tshirt.horse/), run by [jake](https://github.com/jekrb)
+- :sparkles: :globe_with_meridians: [pub.tshirt.horse](https://pub.tshirt.horse/), run by [jake](https://github.com/jekrb) <jake@doge.haus>
+- :sparkles: :globe_with_meridians: [pub.doge.haus](https://pub.doge.haus/), run by [jake](https://github.com/jekrb) <jake@doge.haus>
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](https://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk)
 
 ## pubs with reusable invite codes
