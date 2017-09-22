@@ -7,7 +7,7 @@ If the pub is marked by these labels, then it is also a website which gives out 
 
 Otherwise you'll need to message the pub-owners for an invite, if one is not listed here.
  
-## pub has website which gives out invites
+## Pubs that give out invite codes
 
 Please don't just choose the first pub in the list! In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.
 
