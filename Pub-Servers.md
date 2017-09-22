@@ -9,6 +9,8 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
  
 ## pub has website which gives out invites
 
+Please don't just choose the first pub in the list! In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.
+
 - :sparkles: :globe_with_meridians: [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
