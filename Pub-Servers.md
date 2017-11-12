@@ -26,6 +26,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
  and [Base48 Hackerspace](https://base48.cz/)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
 - :sparkles: :globe_with_meridians: [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
+- :sparkles: :globe_with_meridians: [ssb-pub.macacomaluco.space](http://ssb-pub.macacomaluco.space/), run by [@pirelenito](http://github.com/pirelenito/)
 
 ## pubs with reusable invite codes
 
