@@ -24,7 +24,6 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
  and [Base48 Hackerspace](https://base48.cz/)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
-- :sparkles: :globe_with_meridians: [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by [Root Systems](https://www.rootsystems.nz)
 - :sparkles: :globe_with_meridians: [ssb-pub.macacomaluco.space](http://ssb-pub.macacomaluco.space/), run by [@pirelenito](http://github.com/pirelenito/)
 
 ## pubs with reusable invite codes
@@ -47,6 +46,7 @@ you'll need to contact the owners of these pubs for an invite.
 - [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 - [dev.kemitchell.com](http://dev.kemitchell.com), run by kyle@kemitchell.com (kemitchell on SSB and on IRC)
 - [355ij5sv346bpih2.onion](http://355ij5sv346bpih2.onion:8080) run by arj03@protonmail.ch
+- [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by mikey@rootsystems.nz
 
 ## inactive
 
