@@ -38,6 +38,8 @@ just paste the invite code shown into patchwork.
 `pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=` 
 - [pub.hacky.af](http://pub.hacky.af), run by [@coryzibell](https://twitter.com/coryzibell)
 `pub.hacky.af:30434:@VqbBx7dr72FQwO5ztq4FULpareSMFSwegY1Ruh7XpjA=.ed25519~fvs5DS7+n+WL0TjLCIZNBLgkLrI7JR8oP6zo0lp/+tc=`
+- [ssb.nz](https://ssb.nz), run by [@gardner](https://twitter.com/gar)
+`ssb.nz:8008:@1nAjeL2XLsRDNJq0qerwfVFc4rFkqeHiTcNeQnJeROc=.ed25519~/TGVx07u9rKZL1EKzNFni8i0AnwPJ5JngxBxb9WsaSQ=`
 
 ## other pubs
 
