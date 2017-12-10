@@ -45,11 +45,11 @@ just paste the invite code shown into patchwork.
 
 you'll need to contact the owners of these pubs for an invite.
 
-- [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 - [dev.kemitchell.com](http://dev.kemitchell.com), run by kyle@kemitchell.com (kemitchell on SSB and on IRC)
 - [355ij5sv346bpih2.onion](http://355ij5sv346bpih2.onion:8080) run by arj03@protonmail.ch
 - [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by mikey@rootsystems.nz
 - [ssb.mikey.nz](http://ssb.mikey.nz), run by mikey@enspiral.com
+- [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 
 ## inactive
 
