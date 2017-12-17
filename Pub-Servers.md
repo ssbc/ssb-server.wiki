@@ -21,7 +21,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [pub.tshirt.horse](https://pub.tshirt.horse/), run by [jake](https://github.com/jekrb) | <jake@doge.haus>
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](https://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk)
 - :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
- and [Base48 Hackerspace](https://base48.cz/)
+ and [Base48 Hackerspace](https://base48.cz/) (this looks down for now)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
 - :sparkles: :globe_with_meridians: [ssb-pub.macacomaluco.space](http://ssb-pub.macacomaluco.space/), run by [@pirelenito](http://github.com/pirelenito/)
 
