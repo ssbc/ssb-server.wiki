@@ -29,6 +29,8 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 just paste the invite code shown into patchwork.
 
+- `one.butt.nz`, run by mikey@enspiral.com
+`one.butt.nz:8008:@VJM7w1W19ZsKmG2KnfaoKIM66BRoreEkzaVm/J//wl8=.ed25519~r4hIBk7KC7a9Gknj6Qiuuo4+Et/TS2rjgl6gYgw3OIM=`
 - [ssb.celehner.com](https://git-ssb.celehner.com), EBT gossip only for perf, run by cel@celehner.com
 `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~D0owe/UnNZ9I0Mp9+wIJYIJzqLkTEAry5jWu8cWa1h4=`
 - [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
