@@ -29,8 +29,6 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 just paste the invite code shown into patchwork.
 
-- [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
-`pub.mixmix.io:8008:@uRECWB4KIeKoNMis2UYWyB2aQPvWmS3OePQvBj2zClg=.ed25519~gq+n8AXMdhzwnGWZxWitgczTkbr70drnbEaOi3Noo5M=`
 - [ssb.celehner.com](https://git-ssb.celehner.com), EBT gossip only for perf, run by cel@celehner.com
 `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~D0owe/UnNZ9I0Mp9+wIJYIJzqLkTEAry5jWu8cWa1h4=`
 - [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
@@ -54,4 +52,4 @@ you'll need to contact the owners of these pubs for an invite.
 
 - [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
 - :sparkles: :globe_with_meridians: [128.199.41.108](http://128.199.41.108/) run by [@staltz](https://github.com/staltz)
-
+- [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
