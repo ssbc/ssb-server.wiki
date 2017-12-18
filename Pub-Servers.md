@@ -13,17 +13,11 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
-- :sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
-- :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
 - :sparkles: :globe_with_meridians: [ssb.letshash.com](http://ssb.letshash.com/), run by [@jesseobrien](https://github.com/jesseobrien)
 - :sparkles: :globe_with_meridians: [ssb-pub.solvingmaz.es](https://ssb-pub.solvingmaz.es/), run by [@pelag0s](https://github.com/pelag0s)
-- :sparkles: :globe_with_meridians: [pub.doge.haus](https://pub.doge.haus/), run by [jake](https://github.com/jekrb) | <jake@doge.haus>
 - :sparkles: :globe_with_meridians: [pub.tshirt.horse](https://pub.tshirt.horse/), run by [jake](https://github.com/jekrb) | <jake@doge.haus>
-- :sparkles: :globe_with_meridians: [ssb.ekata.social](https://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk)
-- :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
- and [Base48 Hackerspace](https://base48.cz/) (this looks down for now)
+- :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
-- :sparkles: :globe_with_meridians: [ssb-pub.macacomaluco.space](http://ssb-pub.macacomaluco.space/), run by [@pirelenito](http://github.com/pirelenito/)
 
 ## pubs with reusable invite codes
 
@@ -55,3 +49,8 @@ you'll need to contact the owners of these pubs for an invite.
 - [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
 - :sparkles: :globe_with_meridians: [128.199.41.108](http://128.199.41.108/) run by [@staltz](https://github.com/staltz)
 - [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
+- :sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
+- :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
+- :sparkles: :globe_with_meridians: [pub.doge.haus](https://pub.doge.haus/), run by [jake](https://github.com/jekrb) | <jake@doge.haus>
+- :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
+- :sparkles: :globe_with_meridians: [ssb-pub.macacomaluco.space](http://ssb-pub.macacomaluco.space/), run by [@pirelenito](http://github.com/pirelenito/)
