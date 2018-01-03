@@ -13,7 +13,6 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
-- :sparkles: :globe_with_meridians: [ssb.letshash.com](http://ssb.letshash.com/), run by [@jesseobrien](https://github.com/jesseobrien)
 - :sparkles: :globe_with_meridians: [ssb-pub.solvingmaz.es](https://ssb-pub.solvingmaz.es/), run by [@pelag0s](https://github.com/pelag0s)
 - :sparkles: :globe_with_meridians: [pub.tshirt.horse](https://pub.tshirt.horse/), run by [jake](https://github.com/jekrb) | <jake@doge.haus>
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
