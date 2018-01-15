@@ -18,8 +18,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
 - :sparkles: :globe_with_meridians: [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
-
-## pubs with reusable invite codes
+- :sparkles: :globe_with_meridians: [pub.chuanyan.live](http://pub.chuanyan.live), run by [yiwang](http://github.com/yiwang)
 
 just paste the invite code shown into patchwork.
 
@@ -53,4 +52,4 @@ you'll need to contact the owners of these pubs for an invite.
 - :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
 - :sparkles: :globe_with_meridians: [pub.doge.haus](https://pub.doge.haus/), run by [jake](https://github.com/jekrb) | <jake@doge.haus>
 - :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
-- :sparkles: :globe_with_meridians: [ssb-pub.macacomaluco.space](http://ssb-pub.macacomaluco.space/), run by [@pirelenito](http://github.com/pirelenito/)
+
