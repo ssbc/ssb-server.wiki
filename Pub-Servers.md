@@ -14,7 +14,6 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
 - :sparkles: :globe_with_meridians: [ssb-pub.solvingmaz.es](https://ssb-pub.solvingmaz.es/), run by [@pelag0s](https://github.com/pelag0s)
-- :sparkles: :globe_with_meridians: [pub.tshirt.horse](https://pub.tshirt.horse/), run by [jake](https://github.com/jekrb) | <jake@doge.haus>
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
 - :sparkles: :globe_with_meridians: [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
@@ -50,6 +49,5 @@ you'll need to contact the owners of these pubs for an invite.
 - [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
 - :sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
 - :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
-- :sparkles: :globe_with_meridians: [pub.doge.haus](https://pub.doge.haus/), run by [jake](https://github.com/jekrb) | <jake@doge.haus>
 - :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
 
