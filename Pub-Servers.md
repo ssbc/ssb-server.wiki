@@ -23,8 +23,6 @@ just paste the invite code shown into patchwork.
 
 - `one.butt.nz`, run by mikey@enspiral.com
 `one.butt.nz:8008:@VJM7w1W19ZsKmG2KnfaoKIM66BRoreEkzaVm/J//wl8=.ed25519~r4hIBk7KC7a9Gknj6Qiuuo4+Et/TS2rjgl6gYgw3OIM=`
-- [ssb.celehner.com](https://git-ssb.celehner.com), EBT gossip only for perf, run by cel@celehner.com
-`ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~D0owe/UnNZ9I0Mp9+wIJYIJzqLkTEAry5jWu8cWa1h4=`
 - [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
 `pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=` 
 - [pub.hacky.af](http://pub.hacky.af), run by [@coryzibell](https://twitter.com/coryzibell)
@@ -41,6 +39,7 @@ you'll need to contact the owners of these pubs for an invite.
 - [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by mikey@rootsystems.nz
 - [ssb.mikey.nz](http://ssb.mikey.nz), run by mikey@enspiral.com
 - [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
+- [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 
 ## inactive
 
