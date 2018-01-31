@@ -18,6 +18,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
 - :sparkles: :globe_with_meridians: [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
 - :sparkles: :globe_with_meridians: [pub.chuanyan.live](http://pub.chuanyan.live), run by [yiwang](http://github.com/yiwang)
+- :sparkles: :globe_with_meridians: [technology.ssb-pub.com](http://technology.ssb-pub.com), run by [InternalFX](https://www.internalfx.com) for tech enthusiasts.
 
 just paste the invite code shown into patchwork.
 
