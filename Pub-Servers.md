@@ -13,6 +13,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 - :sparkles: :globe_with_meridians: [ssb.microcultu.re](http://ssb.microcultu.re), run by [@vagelim](https://twitter.com/vagelim)  
 - :sparkles: :globe_with_meridians: [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
+- :sparkles: :globe_with_meridians: [ssb.ockchain.net:8000](http://ssb.ockchain.net:8000), run by [@galchwyn](https://twitter.com/galchwyn)
 
 just paste the invite code shown into patchwork.
 
