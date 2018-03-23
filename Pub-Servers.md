@@ -7,30 +7,25 @@ If the pub is marked by these labels, then it is also a website which gives out 
 
 Otherwise you'll need to message the pub-owners for an invite, if one is not listed here.
  
-## Pubs that give out invite codes
+## Public pubs
 
 ***Please don't just choose the first pub in the list!** In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
 
-- :sparkles: :globe_with_meridians: [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
-
-just paste the invite code shown into patchwork.
-
-- `one.butt.nz`, run by mikey@enspiral.com
-`one.butt.nz:8008:@VJM7w1W19ZsKmG2KnfaoKIM66BRoreEkzaVm/J//wl8=.ed25519~r4hIBk7KC7a9Gknj6Qiuuo4+Et/TS2rjgl6gYgw3OIM=`
-
-## other pubs
+## Private pubs
 
 you'll need to contact the owners of these pubs for an invite.
 
+- [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
+- `one.butt.nz`, run by mikey@enspiral.com
 - [dev.kemitchell.com](http://dev.kemitchell.com), run by kyle@kemitchell.com (kemitchell on SSB and on IRC)
 - [4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080) run by arj03@protonmail.ch
-- [ssb.rootsystems.nz](http://ssb.rootsystems.nz), run by mikey@rootsystems.nz
-- [ssb.mikey.nz](http://ssb.mikey.nz), run by mikey@enspiral.com
+- `ssb.rootsystems.nz`, run by mikey@rootsystems.nz
+- `ssb.mikey.nz`, run by mikey@enspiral.com
 - [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 - ssb.fluffel.io, run by ssb@fluffel.io
 
-## Spotty
+## Spotty Pubs
 
 - :sparkles: :globe_with_meridians: [ssb.ockchain.net:8000](http://ssb.ockchain.net:8000), run by [@galchwyn](https://twitter.com/galchwyn)
 - :sparkles: :globe_with_meridians: [ssb.microcultu.re](http://ssb.microcultu.re), run by [@vagelim](https://twitter.com/vagelim)  
@@ -45,16 +40,16 @@ you'll need to contact the owners of these pubs for an invite.
 `pub.hacky.af:30434:@VqbBx7dr72FQwO5ztq4FULpareSMFSwegY1Ruh7XpjA=.ed25519~fvs5DS7+n+WL0TjLCIZNBLgkLrI7JR8oP6zo0lp/+tc=`
 - [ssb.nz](https://ssb.nz), run by [@gardner](https://twitter.com/gar)
 `ssb.nz:8008:@1nAjeL2XLsRDNJq0qerwfVFc4rFkqeHiTcNeQnJeROc=.ed25519~/TGVx07u9rKZL1EKzNFni8i0AnwPJ5JngxBxb9WsaSQ=`
-
-
-## Inactive
-
-- [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
-- :sparkles: :globe_with_meridians: [128.199.41.108](http://128.199.41.108/) run by [@staltz](https://github.com/staltz)
-- [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
 - :sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
 - :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
 - :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
 - :sparkles: :globe_with_meridians: [pub.chuanyan.live](http://pub.chuanyan.live), run by [yiwang](http://github.com/yiwang)
 - :sparkles: :globe_with_meridians: [technology.ssb-pub.com](http://technology.ssb-pub.com), run by [InternalFX](https://www.internalfx.com) for tech enthusiasts.
+
+## Inactive Pubs
+
+- [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
+- :sparkles: :globe_with_meridians: [128.199.41.108](http://128.199.41.108/) run by [@staltz](https://github.com/staltz)
+- [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
+
 
