@@ -11,20 +11,12 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 ***Please don't just choose the first pub in the list!** In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
 
-- :sparkles: :globe_with_meridians: [ssb.microcultu.re](http://ssb.microcultu.re), run by [@vagelim](https://twitter.com/vagelim)  
 - :sparkles: :globe_with_meridians: [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
-- :sparkles: :globe_with_meridians: [ssb.ockchain.net:8000](http://ssb.ockchain.net:8000), run by [@galchwyn](https://twitter.com/galchwyn)
 
 just paste the invite code shown into patchwork.
 
 - `one.butt.nz`, run by mikey@enspiral.com
 `one.butt.nz:8008:@VJM7w1W19ZsKmG2KnfaoKIM66BRoreEkzaVm/J//wl8=.ed25519~r4hIBk7KC7a9Gknj6Qiuuo4+Et/TS2rjgl6gYgw3OIM=`
-- [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
-`pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=` 
-- [pub.hacky.af](http://pub.hacky.af), run by [@coryzibell](https://twitter.com/coryzibell)
-`pub.hacky.af:30434:@VqbBx7dr72FQwO5ztq4FULpareSMFSwegY1Ruh7XpjA=.ed25519~fvs5DS7+n+WL0TjLCIZNBLgkLrI7JR8oP6zo0lp/+tc=`
-- [ssb.nz](https://ssb.nz), run by [@gardner](https://twitter.com/gar)
-`ssb.nz:8008:@1nAjeL2XLsRDNJq0qerwfVFc4rFkqeHiTcNeQnJeROc=.ed25519~/TGVx07u9rKZL1EKzNFni8i0AnwPJ5JngxBxb9WsaSQ=`
 
 ## other pubs
 
@@ -40,11 +32,19 @@ you'll need to contact the owners of these pubs for an invite.
 
 ## Spotty
 
+- :sparkles: :globe_with_meridians: [ssb.ockchain.net:8000](http://ssb.ockchain.net:8000), run by [@galchwyn](https://twitter.com/galchwyn)
+- :sparkles: :globe_with_meridians: [ssb.microcultu.re](http://ssb.microcultu.re), run by [@vagelim](https://twitter.com/vagelim)  
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
 - :sparkles: :globe_with_meridians: [ssb-pub.solvingmaz.es](https://ssb-pub.solvingmaz.es/), run by [@pelag0s](https://github.com/pelag0s)
+- [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
+`pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=` 
+- [pub.hacky.af](http://pub.hacky.af), run by [@coryzibell](https://twitter.com/coryzibell)
+`pub.hacky.af:30434:@VqbBx7dr72FQwO5ztq4FULpareSMFSwegY1Ruh7XpjA=.ed25519~fvs5DS7+n+WL0TjLCIZNBLgkLrI7JR8oP6zo0lp/+tc=`
+- [ssb.nz](https://ssb.nz), run by [@gardner](https://twitter.com/gar)
+`ssb.nz:8008:@1nAjeL2XLsRDNJq0qerwfVFc4rFkqeHiTcNeQnJeROc=.ed25519~/TGVx07u9rKZL1EKzNFni8i0AnwPJ5JngxBxb9WsaSQ=`
 
 
 ## Inactive
