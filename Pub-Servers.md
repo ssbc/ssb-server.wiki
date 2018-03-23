@@ -24,6 +24,7 @@ you'll need to contact the owners of these pubs for an invite.
 - [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 - ssb.fluffel.io, run by ssb@fluffel.io
+- sb.gibberfish.org, run by info@gibberfish.org
 
 ## Spotty Pubs
 
