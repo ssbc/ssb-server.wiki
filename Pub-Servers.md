@@ -11,6 +11,8 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 ***Please don't just choose the first pub in the list!** In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
 
+- [diasp.club](https://diasp.club), run by [@williamxdavis](https://twitter.com/williamxdavis)
+
 ## Private pubs
 
 you'll need to contact the owners of these pubs for an invite.
@@ -53,5 +55,4 @@ you'll need to contact the owners of these pubs for an invite.
 - [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
 - :sparkles: :globe_with_meridians: [128.199.41.108](http://128.199.41.108/) run by [@staltz](https://github.com/staltz)
 - [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
-
 
