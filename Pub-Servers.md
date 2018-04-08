@@ -35,7 +35,6 @@ you'll need to contact the owners of these pubs for an invite.
 
 ## Spotty Pubs
 
-- :sparkles: :globe_with_meridians: [ssb.ockchain.net:8000](http://ssb.ockchain.net:8000), run by [@galchwyn](https://twitter.com/galchwyn)
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
