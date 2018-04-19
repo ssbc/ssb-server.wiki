@@ -13,7 +13,6 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 - [learningsocieties.org](http://ssb.learningsocieties.org/), run by Ivar ( @wOpevKYrGQKtOmovG1AONicgo3sIhoqbMPj1QMcfRDM=.ed25519 )
 - [https://diefreien.club](https://diefreien.club/), run by Yuval (@EzSBpjJkrXjUnjbOQCppGWnpgkhHnSkSBEUq8kTI6E8=.ed25519)
-- [mattanddaves.pub](http://mattanddaves.pub), run by Matt Lorentz (@kS1GT34Sg+Kzjcqoehz//afmIQC5+CGo8O/KvMddVrM=.ed25519)
 
  
 
