@@ -12,7 +12,6 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 ***Please don't just choose the first pub in the list!** In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
 
 - [learningsocieties.org](http://ssb.learningsocieties.org/), run by Ivar ( @wOpevKYrGQKtOmovG1AONicgo3sIhoqbMPj1QMcfRDM=.ed25519 )
-- [https://diefreien.club](https://diefreien.club/), run by Yuval (@EzSBpjJkrXjUnjbOQCppGWnpgkhHnSkSBEUq8kTI6E8=.ed25519)
 
  
 
@@ -30,6 +29,7 @@ you'll need to contact the owners of these pubs for an invite.
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 - ssb.fluffel.io, run by ssb@fluffel.io
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
+- [https://diefreien.club](https://diefreien.club/), run by Yuval (@EzSBpjJkrXjUnjbOQCppGWnpgkhHnSkSBEUq8kTI6E8=.ed25519)
 
 ## Spotty Pubs
 
