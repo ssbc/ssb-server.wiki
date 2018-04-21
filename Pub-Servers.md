@@ -29,6 +29,7 @@ you'll need to contact the owners of these pubs for an invite.
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 - ssb.fluffel.io, run by ssb@fluffel.io
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
+- [ssb.modern-industry.com](http://ssb.modern-industry.com) run by mike@modern-industry.com
 
 ## Spotty Pubs
 
