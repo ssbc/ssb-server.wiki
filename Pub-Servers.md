@@ -37,8 +37,6 @@ you'll need to contact the owners of these pubs for an invite.
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
 - :sparkles: :globe_with_meridians: [ssb-pub.solvingmaz.es](https://ssb-pub.solvingmaz.es/), run by [@pelag0s](https://github.com/pelag0s)
-- [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
-`pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=` 
 - [pub.hacky.af](http://pub.hacky.af), run by [@coryzibell](https://twitter.com/coryzibell)
 `pub.hacky.af:30434:@VqbBx7dr72FQwO5ztq4FULpareSMFSwegY1Ruh7XpjA=.ed25519~fvs5DS7+n+WL0TjLCIZNBLgkLrI7JR8oP6zo0lp/+tc=`
 - [ssb.nz](https://ssb.nz), run by [@gardner](https://twitter.com/gar)
@@ -53,6 +51,8 @@ you'll need to contact the owners of these pubs for an invite.
 
 ## Inactive Pubs
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
+- [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
+`pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=` 
 - [diasp.club](https://diasp.club), run by [@williamxdavis](https://twitter.com/williamxdavis) 
 - [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
 - :sparkles: :globe_with_meridians: [128.199.41.108](http://128.199.41.108/) run by [@staltz](https://github.com/staltz)
