@@ -35,7 +35,6 @@ you'll need to contact the owners of these pubs for an invite.
 
 - :sparkles: :globe_with_meridians: [ssb.exitsystemcall.com](http://ssb.exitsystemcall.com), run by [Brian Otto](https://github.com/ssbc/scuttlebot/issues/387)
 - :sparkles: :globe_with_meridians: [ssb.hypersignal.xyz](http://ssb.hypersignal.xyz), run by [@yangwao](https://twitter.com/yangwao)
-- :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
 - :sparkles: :globe_with_meridians: [ssb.scuttle-butt.in](https://ssb.scuttle-butt.in/), run by [debjit](https://keybase.io/debjit)
 - :sparkles: :globe_with_meridians: [ssb-pub.solvingmaz.es](https://ssb-pub.solvingmaz.es/), run by [@pelag0s](https://github.com/pelag0s)
 - [pub.lua.cz](http://pub.lua.cz), limits replication reach for perf, run by ezzzdiy@gmail.com
@@ -53,7 +52,7 @@ you'll need to contact the owners of these pubs for an invite.
 `sb.gibberfish.org:8008:@tyk2ktCP/DoDkW0l3479p+GzoYCmlZCRkt8NHSp2BBg=.ed25519~Tsfr8uixxkJX5f7RYgMgUs3k3Mc56wRQN+LBC+olICM=`
 
 ## Inactive Pubs
-
+- :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
 - [diasp.club](https://diasp.club), run by [@williamxdavis](https://twitter.com/williamxdavis) 
 - [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
 - :sparkles: :globe_with_meridians: [128.199.41.108](http://128.199.41.108/) run by [@staltz](https://github.com/staltz)
