@@ -14,6 +14,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - [learningsocieties.org](http://ssb.learningsocieties.org/), run by Ivar ( @wOpevKYrGQKtOmovG1AONicgo3sIhoqbMPj1QMcfRDM=.ed25519 )
 - [mattanddaves.pub](http://mattanddaves.pub), run by Matt Lorentz (@kS1GT34Sg+Kzjcqoehz//afmIQC5+CGo8O/KvMddVrM=.ed25519)		
 - [zie.one](https://www.zie.one), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
+- [ssb.losno.co](https://ssb.losno.co), run by kode54 (@TU6163LaDNyNVN1FG5ECFQ/6tppSGexchR5MFJS52I0=.ed25519)
  
 
 ## Private pubs
