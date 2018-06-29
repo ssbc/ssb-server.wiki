@@ -17,7 +17,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - [ssb.losno.co](https://ssb.losno.co), run by kode54 (@TU6163LaDNyNVN1FG5ECFQ/6tppSGexchR5MFJS52I0=.ed25519)
 - ssb.mawersoft.co.uk, run by [its_notjack](https://jack.mawersoft.co.uk) (@8VYNBjNNE4zDNOXgrf42tV5uIRuTyYBogZ46aOGbTOs=.ed25519)
 `ssb.mawersoft.co.uk:8008:@MzTi1ONB9yUjy+7qVQlqZCjdH0BHbn31cY9QAKB8t44=.ed25519~cIDLSWrwWZFi/bmmzk99ta0TW3woF3ucaL+gfVhTax8=`
-- [organicdesign.pub](http://organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
+- [organicdesign.pub](https://organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
 
 ## Private pubs
 
