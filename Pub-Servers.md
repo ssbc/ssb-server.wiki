@@ -25,7 +25,6 @@ you'll need to contact the owners of these pubs for an invite.
 
 - [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
 - `one.butt.nz`, run by mikey@enspiral.com
-- [dev.kemitchell.com](http://dev.kemitchell.com), run by kyle@kemitchell.com (kemitchell on SSB and on IRC)
 - [4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080) run by arj03@protonmail.ch
 - `ssb.rootsystems.nz`, run by mikey@rootsystems.nz
 - `ssb.mikey.nz`, run by mikey@enspiral.com
