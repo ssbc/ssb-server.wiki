@@ -28,7 +28,6 @@ you'll need to contact the owners of these pubs for an invite.
 - [4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080) run by arj03@protonmail.ch
 - `ssb.rootsystems.nz`, run by mikey@rootsystems.nz
 - `ssb.mikey.nz`, run by mikey@enspiral.com
-- [pub.larpa.net](http://pub.larpa.net), run by dominic.tarr@gmail.com (domanic on freenode)
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 - ssb.fluffel.io, run by ssb@fluffel.io
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
