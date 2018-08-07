@@ -18,6 +18,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - ssb.mawersoft.co.uk, run by [its_notjack](https://jack.mawersoft.co.uk) (@8VYNBjNNE4zDNOXgrf42tV5uIRuTyYBogZ46aOGbTOs=.ed25519)
 `ssb.mawersoft.co.uk:8008:@MzTi1ONB9yUjy+7qVQlqZCjdH0BHbn31cY9QAKB8t44=.ed25519~cIDLSWrwWZFi/bmmzk99ta0TW3woF3ucaL+gfVhTax8=`
 - :globe_with_meridians: [organicdesign.pub](https://organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
+- [mle.party](https://mle.party/#scuttlebutt), run by commagray (@N2DZllcyA+oJ72JpEJ6V6Jns/Te2DGe9YGZe6xy8iIM=.ed25519)
 
 ## Private pubs
 
