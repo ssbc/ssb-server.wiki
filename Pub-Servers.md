@@ -19,6 +19,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 `ssb.mawersoft.co.uk:8008:@MzTi1ONB9yUjy+7qVQlqZCjdH0BHbn31cY9QAKB8t44=.ed25519~cIDLSWrwWZFi/bmmzk99ta0TW3woF3ucaL+gfVhTax8=`
 - :globe_with_meridians: [organicdesign.pub](https://organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
 - [mle.party](https://mle.party/#scuttlebutt), run by commagray (@N2DZllcyA+oJ72JpEJ6V6Jns/Te2DGe9YGZe6xy8iIM=.ed25519)
+- :sparkles: :globe_with_meridians: [qypea1.dyndns.info:8080](http://qypea1.dyndns.info:8080), run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
 
 ## Private pubs
 
@@ -33,7 +34,6 @@ you'll need to contact the owners of these pubs for an invite.
 - ssb.fluffel.io, run by ssb@fluffel.io
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
 - [ssb.modern-industry.com](http://ssb.modern-industry.com) run by mike@modern-industry.com
-- :sparkles: :globe_with_meridians: [qypea1.dyndns.info:8080](http://qypea1.dyndns.info:8080), run by DavidW
 
 ## Spotty Pubs
 
