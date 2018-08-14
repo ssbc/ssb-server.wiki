@@ -13,7 +13,7 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
 - [learningsocieties.org](http://ssb.learningsocieties.org/), run by Ivar ( @wOpevKYrGQKtOmovG1AONicgo3sIhoqbMPj1QMcfRDM=.ed25519 )
 - [mattanddaves.pub](http://mattanddaves.pub), run by Matt Lorentz (@kS1GT34Sg+Kzjcqoehz//afmIQC5+CGo8O/KvMddVrM=.ed25519)		
-- [zie.one](https://www.zie.one), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
+- [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
 - [ssb.losno.co](https://ssb.losno.co), run by kode54 (@TU6163LaDNyNVN1FG5ECFQ/6tppSGexchR5MFJS52I0=.ed25519)
 - ssb.mawersoft.co.uk, run by [its_notjack](https://jack.mawersoft.co.uk) (@8VYNBjNNE4zDNOXgrf42tV5uIRuTyYBogZ46aOGbTOs=.ed25519)
 `ssb.mawersoft.co.uk:8008:@MzTi1ONB9yUjy+7qVQlqZCjdH0BHbn31cY9QAKB8t44=.ed25519~cIDLSWrwWZFi/bmmzk99ta0TW3woF3ucaL+gfVhTax8=`
