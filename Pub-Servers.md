@@ -54,7 +54,7 @@ you'll need to contact the owners of these pubs for an invite.
 - **sb.gibberfish.org**, run by info@gibberfish.org
 `sb.gibberfish.org:8008:@tyk2ktCP/DoDkW0l3479p+GzoYCmlZCRkt8NHSp2BBg=.ed25519~Tsfr8uixxkJX5f7RYgMgUs3k3Mc56wRQN+LBC+olICM=`
 - **ssb-pub.romuloalv.es**, run by [@romuloalves](https://github.com/romuloalves)
-`ssb-pub.romuloalv.es:8008:@nbdRF5za2vQiSiNFVooOOGeJGEPdQXvPBv5crskWRGU=.ed25519~pyfC/1rF6HcTfOmXix0IJzxc5Ql4GRhSKCvPWrtz7W0=`
+`ssb-pub.romuloalv.es:8008:@nbdRF5za2vQiSiNFVooOOGeJGEPdQXvPBv5crskWRGU=.ed25519~QcPmMLMaNxjvNkijIS3MYVHH3cTw6q5BY1EgL0DAnQs=`
 
 ## Inactive Pubs
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
