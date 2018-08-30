@@ -50,8 +50,6 @@ you'll need to contact the owners of these pubs for an invite.
 - :sparkles: :globe_with_meridians: [technology.ssb-pub.com](http://technology.ssb-pub.com), run by [InternalFX](https://www.internalfx.com) for tech enthusiasts.
 - **sb.gibberfish.org**, run by info@gibberfish.org
 `sb.gibberfish.org:8008:@tyk2ktCP/DoDkW0l3479p+GzoYCmlZCRkt8NHSp2BBg=.ed25519~Tsfr8uixxkJX5f7RYgMgUs3k3Mc56wRQN+LBC+olICM=`
-- **ssb-pub.romuloalv.es**, run by [@romuloalves](https://github.com/romuloalves)
-`ssb-pub.romuloalv.es:8008:@nbdRF5za2vQiSiNFVooOOGeJGEPdQXvPBv5crskWRGU=.ed25519~QcPmMLMaNxjvNkijIS3MYVHH3cTw6q5BY1EgL0DAnQs=`
 
 ## Inactive Pubs
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
@@ -60,3 +58,4 @@ you'll need to contact the owners of these pubs for an invite.
 - [diasp.club](https://diasp.club), run by [@williamxdavis](https://twitter.com/williamxdavis) 
 - [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
 - [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
+- **ssb-pub.romuloalv.es**, run by [@romuloalves](https://github.com/romuloalves)
