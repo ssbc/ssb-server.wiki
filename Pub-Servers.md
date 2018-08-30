@@ -59,5 +59,4 @@ you'll need to contact the owners of these pubs for an invite.
 `pub.lua.cz:8008:@xYSW6eVu8gTS/nTSXZiH97dgKZ+wp7NkomR6WKK/PBI=.ed25519~iQ16RuvjKZqy/RhiXXmW9+6wuZNq+SBI8evG3PotxvI=` 
 - [diasp.club](https://diasp.club), run by [@williamxdavis](https://twitter.com/williamxdavis) 
 - [grimwire.com](http://grimwire.com), run by pfrazee@gmail.com (pfraze on freenode)
-- :sparkles: :globe_with_meridians: [128.199.41.108](http://128.199.41.108/) run by [@staltz](https://github.com/staltz)
 - [pub.mixmix.io](http://pub.mixmix.io), run by mix@enspiral.com
