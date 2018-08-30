@@ -16,7 +16,6 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 - [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
 - [ssb.losno.co](https://ssb.losno.co), run by kode54 (@TU6163LaDNyNVN1FG5ECFQ/6tppSGexchR5MFJS52I0=.ed25519)
 - :globe_with_meridians: [organicdesign.pub](https://organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
-- [mle.party](https://mle.party/#scuttlebutt), run by commagray (@N2DZllcyA+oJ72JpEJ6V6Jns/Te2DGe9YGZe6xy8iIM=.ed25519)
 - :sparkles: :globe_with_meridians: [qypea1.dyndns.info:8080](http://qypea1.dyndns.info:8080), run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
 
 ## Private pubs
