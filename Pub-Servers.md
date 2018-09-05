@@ -47,7 +47,6 @@ you'll need to contact the owners of these pubs for an invite.
 - :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
 - :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
 - :sparkles: :globe_with_meridians: [pub.chuanyan.live](http://pub.chuanyan.live), run by [yiwang](http://github.com/yiwang)
-- :sparkles: :globe_with_meridians: [technology.ssb-pub.com](http://technology.ssb-pub.com), run by [InternalFX](https://www.internalfx.com) for tech enthusiasts.
 - **sb.gibberfish.org**, run by info@gibberfish.org
 `sb.gibberfish.org:8008:@tyk2ktCP/DoDkW0l3479p+GzoYCmlZCRkt8NHSp2BBg=.ed25519~Tsfr8uixxkJX5f7RYgMgUs3k3Mc56wRQN+LBC+olICM=`
 
