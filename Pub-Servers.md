@@ -28,6 +28,8 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 - :sparkles: :globe_with_meridians: [qypea1.dyndns.info:8080](http://qypea1.dyndns.info:8080), run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
 - :1234: [ssb.celehner.com](https://git-ssb.celehner.com), run by [@cel](mailto:cel@celehner.com)
   - public invite: `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~//Xepd1UQZL9StPqqzA7s25FU6WyLJDyTtConpd74KU=`
+- :butterfly: :1234:  `nyc.pub.kiliman.io`, Kiliman Pub Server NYC run by [@kiliman](https://github.com/kiliman)
+  - public invite: `nyc.pub.kiliman.io:8008:@1MCDaYSDpjsgtMkgB2CfqrouffoxvLiRu/QICE7LQPs=.ed25519~7AKfEoIl+Dti7oRpc6MSKhrhvHdmUJQ7zy6AtmSOnLM=`
 
 ## Private pubs
 
