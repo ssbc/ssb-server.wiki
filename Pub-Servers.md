@@ -26,6 +26,8 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 - [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
 - :globe_with_meridians: [organicdesign.pub](https://organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
 - :sparkles: :globe_with_meridians: [qypea1.dyndns.info:8080](http://qypea1.dyndns.info:8080), run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
+- :1234: [ssb.celehner.com](https://git-ssb.celehner.com), run by [@cel](mailto:cel@celehner.com)
+  - public invite: `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~//Xepd1UQZL9StPqqzA7s25FU6WyLJDyTtConpd74KU=`
 
 ## Private pubs
 
@@ -36,7 +38,6 @@ you'll need to contact the owners of these pubs for an invite.
 - [4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080) run by arj03@protonmail.ch
 - :butterfly:  `ssb.rootsystems.nz`, run by [@dinosaur](https://dinosaur.is)
 - :butterfly:  `ssb.mikey.nz`, run by [@dinosaur](https://dinosaur.is)
-- [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 - ssb.fluffel.io, run by ssb@fluffel.io
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
 - [ssb.modern-industry.com](http://ssb.modern-industry.com) run by mike@modern-industry.com
