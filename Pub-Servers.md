@@ -12,6 +12,8 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 
 ***Please don't just choose the first pub in the list!** In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
 
+For all but the first, you will need to visit the pub's page to get an invite code.  (The codes here are the pub's address within SSB, not invite codes.)  But for the first one, you can copy and paste the invite code right from here.
+
 - :butterfly: `many.butt.nz`, run by [@dinosaur](https://dinosaur.is)
   - multi-use invite: `many.butt.nz:8008:@o3OcykTU7zdsm+WKoGl74XAoyDI/SWlVbIeyHHinQXQ=.ed25519~Se1dEm/vb/9c/pKs9eqGY7514p0b7KdR5/+myMIKCKo=`
 - :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
