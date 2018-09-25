@@ -2,6 +2,7 @@ This is an informal registry of pub servers. Please add your own pub if you star
 
 If the pub is marked by these labels, then it is also a website which gives out invite codes!
 
+- :butterfly: = uses [ssb-pub](https://github.com/ahdinosaur/ssb-pub)
 - :sparkles: = uses [easy-ssb-pub](https://github.com/staltz/easy-ssb-pub)
 - :globe_with_meridians: = Pub has a page where anyone can get freely request a fresh invitation.
 
@@ -10,6 +11,9 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 ## Public pubs
 
 ***Please don't just choose the first pub in the list!** In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
+
+- :butterfly: `many.butt.nz`, run by [@dinosaur](https://dinosaur.is)
+  - multi-use invite: `many.butt.nz:8008:@o3OcykTU7zdsm+WKoGl74XAoyDI/SWlVbIeyHHinQXQ=.ed25519~Se1dEm/vb/9c/pKs9eqGY7514p0b7KdR5/+myMIKCKo=`
 - :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
 - [learningsocieties.org](http://ssb.learningsocieties.org/), run by Ivar ( @wOpevKYrGQKtOmovG1AONicgo3sIhoqbMPj1QMcfRDM=.ed25519 )
 - [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
@@ -21,10 +25,10 @@ Otherwise you'll need to message the pub-owners for an invite, if one is not lis
 you'll need to contact the owners of these pubs for an invite.
 
 - [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
-- `one.butt.nz`, run by mikey@enspiral.com
+- :butterfly:  `one.butt.nz`, run by [@dinosaur](https://dinosaur.is)
 - [4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080) run by arj03@protonmail.ch
-- `ssb.rootsystems.nz`, run by mikey@rootsystems.nz
-- `ssb.mikey.nz`, run by mikey@enspiral.com
+- :butterfly:  `ssb.rootsystems.nz`, run by [@dinosaur](https://dinosaur.is)
+- :butterfly:  `ssb.mikey.nz`, run by [@dinosaur](https://dinosaur.is)
 - [ssb.celehner.com](https://git-ssb.celehner.com), run by cel@celehner.com
 - ssb.fluffel.io, run by ssb@fluffel.io
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
