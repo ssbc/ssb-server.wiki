@@ -27,7 +27,7 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 - :1234: [ssb.celehner.com](https://git-ssb.celehner.com), run by [@cel](mailto:cel@celehner.com)
   - public invite: `ssb.celehner.com:8008:@5XaVcAJ5DklwuuIkjGz4lwm2rOnMHHovhNg7BFFnyJ8=.ed25519~//Xepd1UQZL9StPqqzA7s25FU6WyLJDyTtConpd74KU=`
 - :butterfly: :1234:  `nyc.pub.kiliman.io`, Kiliman Pub Server NYC run by [@kiliman](https://github.com/kiliman)
-  - public invite: `nyc.pub.kiliman.io:8008:@1MCDaYSDpjsgtMkgB2CfqrouffoxvLiRu/QICE7LQPs=.ed25519~7AKfEoIl+Dti7oRpc6MSKhrhvHdmUJQ7zy6AtmSOnLM=`
+  - public invite: `nyc.pub.kiliman.io:8008:@1MCDaYSDpjsgtMkgB2CfqrouffoxvLiRu/QICE7LQPs=.ed25519~PvuJ7ciDaL4+3ETKw5FtfwGY3LUmA5qLqVcF4X7M5EM=`
 
 ## Private pubs
 
