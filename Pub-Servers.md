@@ -63,8 +63,6 @@ you'll need to contact the owners of these pubs for an invite.
 - :sparkles: :globe_with_meridians: [pub.chuanyan.live](http://pub.chuanyan.live), run by [yiwang](http://github.com/yiwang)
 - **sb.gibberfish.org**, run by info@gibberfish.org
 `sb.gibberfish.org:8008:@tyk2ktCP/DoDkW0l3479p+GzoYCmlZCRkt8NHSp2BBg=.ed25519~Tsfr8uixxkJX5f7RYgMgUs3k3Mc56wRQN+LBC+olICM=`
-- :butterfly: :1234:  `ssb.acebutt.xyz`, run by [@alexeldeib](https://github.com/alexeldeib) (@UMIf9IxNG73uyOxR+D5X2n9nG9uScmLgVtiZS+diTSM=.ed25519)
-  - public invite: `ssb.acebutt.xyz:8008:@uAozEM5hLMMVkRvXMyIpkdQrwPDJ8zfE1Z3UwN7LIbk=.ed25519~LFq1I0WTU0R74qDEBSdrVUB+Aw7LRML2scqG2PsQZps=`
 
 ## Inactive Pubs
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
