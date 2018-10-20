@@ -23,7 +23,9 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 - [learningsocieties.org](http://ssb.learningsocieties.org/), run by Ivar ( @wOpevKYrGQKtOmovG1AONicgo3sIhoqbMPj1QMcfRDM=.ed25519 )
 - [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
 - :butterfly: :globe_with_meridians: [organicdesign.pub](https://organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
-- :sparkles: :globe_with_meridians: [qypea1.dyndns.info:8080](http://qypea1.dyndns.info:8080), run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
+- :1234: `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
+  - public invite:
+`qypea1.dyndns.info:8008:@1sw77BWBwCzMlQuPG0YkZw8uiHRpEeBe5uLjzXGY36w=.ed25519~gaFJtzHXCBzov9l4xndrqNYQVQ30KyvvxvpUEG9nkS0=`
 - :butterfly: :1234:  `nyc.pub.kiliman.io`, Pub Server hosted in New York City run by [@kiliman](https://github.com/kiliman)
   - public invite: `nyc.pub.kiliman.io:8008:@1MCDaYSDpjsgtMkgB2CfqrouffoxvLiRu/QICE7LQPs=.ed25519~PvuJ7ciDaL4+3ETKw5FtfwGY3LUmA5qLqVcF4X7M5EM=`
 - :butterfly: :1234:  `butt.caasih.net`, run by [@caasi](https://github.com/caasi) (@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)
