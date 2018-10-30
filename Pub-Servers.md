@@ -20,7 +20,6 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 *In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
 
 - :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
-- [learningsocieties.org](http://ssb.learningsocieties.org/), run by Ivar ( @wOpevKYrGQKtOmovG1AONicgo3sIhoqbMPj1QMcfRDM=.ed25519 )
 - [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
 - :butterfly: :globe_with_meridians: [ssb.organicdesign.pub](https://ssb.organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
 - :1234: `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
@@ -38,6 +37,7 @@ you'll need to contact the owners of these pubs for an invite.
 - :butterfly:  `many.butt.nz`, run by [@dinosaur](https://dinosaur.is), email mikey@enspiral.com for an invite!
 - [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
 - :butterfly:  `one.butt.nz`, run by [@dinosaur](https://dinosaur.is)
+- :butterfly: [ssb.learningsocieties.org](http://ssb.learningsocieties.org/), run by [Ivar](mailto:ssb@learningsocieties.org)
 - [4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080) run by arj03@protonmail.ch
 - :butterfly:  `ssb.rootsystems.nz`, run by [@dinosaur](https://dinosaur.is)
 - :butterfly:  `ssb.mikey.nz`, run by [@dinosaur](https://dinosaur.is)
