@@ -44,7 +44,7 @@ you'll need to contact the owners of these pubs for an invite.
 - ssb.fluffel.io, run by ssb@fluffel.io
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
 - [ssb.modern-industry.com](http://ssb.modern-industry.com) run by mike@modern-industry.com
-- [ssb.celehner.com](https://git-ssb.celehner.com), run by [@cel](mailto:cel@celehner.com)
+- [ssb.celehner.com](https://ssb.celehner.com/), run by [@cel](mailto:cel@celehner.com) (@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)
 
 ## Spotty Pubs
 
