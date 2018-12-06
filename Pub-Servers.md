@@ -27,6 +27,8 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 `qypea1.dyndns.info:8008:@1sw77BWBwCzMlQuPG0YkZw8uiHRpEeBe5uLjzXGY36w=.ed25519~gaFJtzHXCBzov9l4xndrqNYQVQ30KyvvxvpUEG9nkS0=`
 - :butterfly: :1234:  `butt.caasih.net`, run by [@caasi](https://github.com/caasi) (@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)
   - public invite: `butt.caasih.net:8008:@QIlKZ8DMw9XpjpRZ96RBLpfkLnOUZSqamC6WMddGh3I=.ed25519~lJ3GvvF6zVz/KiO/od3yKsamFl7T+yKFhc3rXVrVgvU=`
+- [pub.verse.app](https://pub.verse.app), run by [verse](https://verse.app/)
+
 
 ## Private pubs
 
