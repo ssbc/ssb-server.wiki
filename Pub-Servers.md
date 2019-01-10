@@ -25,9 +25,6 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 - :1234: `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
   - public invite:
 `qypea1.dyndns.info:8008:@1sw77BWBwCzMlQuPG0YkZw8uiHRpEeBe5uLjzXGY36w=.ed25519~gaFJtzHXCBzov9l4xndrqNYQVQ30KyvvxvpUEG9nkS0=`
-- :butterfly: :1234: [chaos.family](https://chaos.family), run by [@stv0g](@dArlBpL16fq8eJp49rT/i9+efp5g4qT/XTiFehWYmYY=.ed25519
-)
-  - public invite: `chaos.family:8008:@1Wc5iBViAUN3/NDBTZKz9IFcDHjThYKTQ2GH9gqRa6Y=.ed25519~boJb63N/hduTvss7acE5CJv6tj8QZL16/vHbVBdvLqc=`
 - :butterfly: :1234: `butt.caasih.net`, run by [@caasi](https://github.com/caasi) (@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)
   - public invite: `butt.caasih.net:8008:@QIlKZ8DMw9XpjpRZ96RBLpfkLnOUZSqamC6WMddGh3I=.ed25519~lJ3GvvF6zVz/KiO/od3yKsamFl7T+yKFhc3rXVrVgvU=`
 - [pub.verse.app](https://pub.verse.app), run by [verse](https://verse.app/)
@@ -37,6 +34,7 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 
 you'll need to contact the owners of these pubs for an invite.
 
+- :butterfly: [chaos.family](https://chaos.family), run by [@stv0g](https://chaos.social/@stv0g)
 - :butterfly:  `many.butt.nz`, run by [@dinosaur](https://dinosaur.is), email mikey@enspiral.com for an invite!
 - [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
 - :butterfly:  `one.butt.nz`, run by [@dinosaur](https://dinosaur.is)
