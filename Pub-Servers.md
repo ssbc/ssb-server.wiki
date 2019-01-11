@@ -19,15 +19,8 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 
 *In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
 
-- :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
 - [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
 - :butterfly: :globe_with_meridians: [ssb.organicdesign.pub](https://ssb.organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
-- :1234: `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
-  - public invite:
-`qypea1.dyndns.info:8008:@1sw77BWBwCzMlQuPG0YkZw8uiHRpEeBe5uLjzXGY36w=.ed25519~gaFJtzHXCBzov9l4xndrqNYQVQ30KyvvxvpUEG9nkS0=`
-- :butterfly: :1234: `butt.caasih.net`, run by [@caasi](https://github.com/caasi) (@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)
-  - public invite: `butt.caasih.net:8008:@QIlKZ8DMw9XpjpRZ96RBLpfkLnOUZSqamC6WMddGh3I=.ed25519~lJ3GvvF6zVz/KiO/od3yKsamFl7T+yKFhc3rXVrVgvU=`
-- [pub.verse.app](https://pub.verse.app), run by [verse](https://verse.app/)
 
 
 ## Private pubs
@@ -46,6 +39,9 @@ you'll need to contact the owners of these pubs for an invite.
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
 - [ssb.modern-industry.com](http://ssb.modern-industry.com) run by mike@modern-industry.com
 - [ssb.celehner.com](https://ssb.celehner.com/), run by [@cel](mailto:cel@celehner.com) (@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)
+- :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
+- :butterfly: `butt.caasih.net`, run by [@caasi](https://github.com/caasi) (@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)
+- `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
 
 ## Spotty Pubs
 
@@ -63,6 +59,7 @@ you'll need to contact the owners of these pubs for an invite.
 - :sparkles: :globe_with_meridians: [pub.chuanyan.live](http://pub.chuanyan.live), run by [yiwang](http://github.com/yiwang)
 - **sb.gibberfish.org**, run by info@gibberfish.org
 `sb.gibberfish.org:8008:@tyk2ktCP/DoDkW0l3479p+GzoYCmlZCRkt8NHSp2BBg=.ed25519~Tsfr8uixxkJX5f7RYgMgUs3k3Mc56wRQN+LBC+olICM=`
+- [pub.verse.app](https://pub.verse.app), run by [verse](https://verse.app/)
 
 ## Inactive Pubs
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
