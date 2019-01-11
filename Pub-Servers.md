@@ -6,6 +6,7 @@ If the pub is marked by these labels, then it is also a website which gives out 
 - :sparkles: = uses [easy-ssb-pub](https://github.com/staltz/easy-ssb-pub)
 - :globe_with_meridians: = pub has a page where anyone can get freely request a fresh invitation
 - :1234: = pub has a public invite listed on this page
+- :money_with_wings: = pub has invite codes for sale
 
 Otherwise you'll need to message the pub-owners for an invite, if one is not listed here.
  
@@ -38,7 +39,7 @@ you'll need to contact the owners of these pubs for an invite.
 - ssb.fluffel.io, run by ssb@fluffel.io
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
 - [ssb.modern-industry.com](http://ssb.modern-industry.com) run by mike@modern-industry.com
-- [ssb.celehner.com](https://ssb.celehner.com/), run by [@cel](mailto:cel@celehner.com) (@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)
+- :money_with_wings: [ssb.celehner.com](https://ssb.celehner.com/), run by [@cel](mailto:cel@celehner.com) (@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)
 - :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
 - :butterfly: `butt.caasih.net`, run by [@caasi](https://github.com/caasi) (@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)
 - `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
