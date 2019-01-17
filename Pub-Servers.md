@@ -40,6 +40,7 @@ you'll need to contact the owners of these pubs for an invite.
 - [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
 - [ssb.modern-industry.com](http://ssb.modern-industry.com) run by mike@modern-industry.com
 - :money_with_wings: [ssb.celehner.com](https://ssb.celehner.com/), run by [@cel](mailto:cel@celehner.com) (@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)
+- :seedling: `eight45.net`, run by [@noffle](mailto:sww@eight45.net)
 - :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
 - :butterfly: `butt.caasih.net`, run by [@caasi](https://github.com/caasi) (@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)
 - `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)
