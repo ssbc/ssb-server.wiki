@@ -23,7 +23,7 @@ For :1234: pubs, you can copy and paste the invite code right from here.
 - [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
 - :butterfly: :globe_with_meridians: [ssb.organicdesign.pub](https://ssb.organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
 - :1234: `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519) `qypea1.dyndns.info:8008:@6lOh+rLq4MQubPQoKenbB9ipq75NVc2FAjy30MTc08o=.ed25519~93RP4aT6YNm+7++Ab3VQd+w/CL2w6p8QuX7fRaUs9cY=`
-- :1234: `publibertynetwork.tk` `publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~8yDbHlogCKlu+tiDqIZIsHY0cAwyzV0A+c3FnwONTsA=`
+- :1234: `publibertynetwork.tk`, run by NCore `publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~8yDbHlogCKlu+tiDqIZIsHY0cAwyzV0A+c3FnwONTsA=`
 
 
 ## Private pubs
