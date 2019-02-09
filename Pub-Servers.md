@@ -34,7 +34,6 @@ you'll need to contact the owners of these pubs for an invite.
 - :butterfly:  `many.butt.nz`, run by [@dinosaur](https://dinosaur.is), email mikey@enspiral.com for an invite!
 - [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
 - :butterfly:  `one.butt.nz`, run by [@dinosaur](https://dinosaur.is)
-- :butterfly: [ssb.learningsocieties.org](http://ssb.learningsocieties.org/), run by [Ivar](mailto:ssb@learningsocieties.org)
 - [4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080) run by arj03@protonmail.ch
 - :butterfly:  `ssb.rootsystems.nz`, run by [@dinosaur](https://dinosaur.is)
 - :butterfly:  `ssb.mikey.nz`, run by [@dinosaur](https://dinosaur.is)
@@ -64,6 +63,9 @@ you'll need to contact the owners of these pubs for an invite.
 - **sb.gibberfish.org**, run by info@gibberfish.org
 `sb.gibberfish.org:8008:@tyk2ktCP/DoDkW0l3479p+GzoYCmlZCRkt8NHSp2BBg=.ed25519~Tsfr8uixxkJX5f7RYgMgUs3k3Mc56wRQN+LBC+olICM=`
 - [pub.verse.app](https://pub.verse.app), run by [verse](https://verse.app/)
+
+## Full Pubs - At Member Capacity
+- :butterfly: [ssb.learningsocieties.org](http://ssb.learningsocieties.org/), run by [Ivar](mailto:ssb@learningsocieties.org)
 
 ## Inactive Pubs
 - :sparkles: :globe_with_meridians: [ssb.ekata.social](http://ssb.ekata.social/), run by [@mashiweirk](https://github.com/mashiweirk) and [Base48 Hackerspace](https://base48.cz/)
