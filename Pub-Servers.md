@@ -1,50 +1,57 @@
 This is an informal registry of pub servers. Please add your own pub if you start one!
 
-If the pub is marked by these labels, then it is also a website which gives out invite codes!
+Some pubs have invite codes listed on this page, others on their own website, and others are private & require you to email / message the pub operator to get an invite code. Pubs marked by :money_with_wings: have invite codes for sale.
 
-- :butterfly: = uses [ssb-pub](https://github.com/ahdinosaur/ssb-pub)
-- :sparkles: = uses [easy-ssb-pub](https://github.com/staltz/easy-ssb-pub)
-- :globe_with_meridians: = pub has a page where anyone can get freely request a fresh invitation
-- :1234: = pub has a public invite listed on this page
-- :money_with_wings: = pub has invite codes for sale
+## What is a pub?
 
-Otherwise you'll need to message the pub-owners for an invite, if one is not listed here.
- 
+A pub is just like any other peer in the scuttlebutt network, that replicates feeds to other peers, except it also (generally):
+
+1. is always online
+2. has a public ip address
+3. offers *invite codes*
+
+## What is an invite code?
+
+An invite code looks something like this:
+
+```
+foo.bar.co.nz:8009:@6lOh+rLq4MQubPQoKenbB827dh5NVc2FAjy30MTc08o=.ed25519~93RP4aT6YNm+7++Ab3VQd+w/CL2w6p8QuX7fRaUs9cY=
+```
+
+It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and a unique identifier that helps the pub identify that it is in fact an invite code that it gave out. This will make the pub follow you, which helps replicate your feed to a more broad portion of the network!
+
 ## Public pubs
 
-For :globe_with_meridians: pubs, you will need to visit the pub's page to get an invite code.  (The codes here are the pub's address within SSB, not invite codes.)
+***Please don't just choose the first pub in the list!*** *In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
 
-For :1234: pubs, you can copy and paste the invite code right from here.
-
-***Please don't just choose the first pub in the list!***
-
-*In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
-
-- [zie.one](https://www.zie.one/en/ssb/), run by zie (@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)
-- :butterfly: :globe_with_meridians: [ssb.organicdesign.pub](https://ssb.organicdesign.pub), run by [Aran](https://organicdesign.nz/aran) (@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)
-- :1234: `qypea1.dyndns.info`, run by DavidW (@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519) `qypea1.dyndns.info:8009:@6lOh+rLq4MQubPQoKenbB9ipq75NVc2FAjy30MTc08o=.ed25519~93RP4aT6YNm+7++Ab3VQd+w/CL2w6p8QuX7fRaUs9cY=`
-- :1234: `publibertynetwork.tk`, run by NCore (@ZHGhegofEa9G18wgPmmPfko9nF4QGlR/a9Ub2h92kBI=.ed25519) `publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~8yDbHlogCKlu+tiDqIZIsHY0cAwyzV0A+c3FnwONTsA=`
+|Pub Name|Operator|Invite Code|
+|--------|--------|-----------|
+|[zie.one](https://www.zie.one/en/ssb/)|[@zie](@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)|scroll to the bottom of https://www.zie.one/en/ssb/|
+|[ssb.organicdesign.pub](https://ssb.organicdesign.pub)|[Aran](https://organicdesign.nz/aran) [@Aran](@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)|visit https://ssb.organicdesign.pub|
+|`qypea1.dyndns.info`|[DavidW](@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)| `qypea1.dyndns.info:8009:@6lOh+rLq4MQubPQoKenbB9ipq75NVc2FAjy30MTc08o=.ed25519~93RP4aT6YNm+7++Ab3VQd+w/CL2w6p8QuX7fRaUs9cY=`|
+|`publibertynetwork.tk`|[NCore](@ZHGhegofEa9G18wgPmmPfko9nF4QGlR/a9Ub2h92kBI=.ed25519)|`publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~8yDbHlogCKlu+tiDqIZIsHY0cAwyzV0A+c3FnwONTsA=`|
 
 
 ## Private pubs
 
-you'll need to contact the owners of these pubs for an invite.
+You'll need to contact the owners of these pubs for an invite.
 
-- :butterfly: [chaos.family](https://chaos.family), run by [@stv0g](https://chaos.social/@stv0g)
-- :butterfly:  `many.butt.nz`, run by [@dinosaur](https://dinosaur.is), email mikey@enspiral.com for an invite!
-- [pub.heropunch.io](https://pub.heropunch.io/), run by [xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)
-- :butterfly:  `one.butt.nz`, run by [@dinosaur](https://dinosaur.is)
-- [4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080) run by arj03@protonmail.ch
-- :butterfly:  `ssb.rootsystems.nz`, run by [@dinosaur](https://dinosaur.is)
-- :butterfly:  `ssb.mikey.nz`, run by [@dinosaur](https://dinosaur.is)
-- ssb.fluffel.io, run by ssb@fluffel.io
-- [ssb.yuv.al](http://ssb.yuv.al), run by [yuvadm](https://yuv.al)
-- [ssb.modern-industry.com](http://ssb.modern-industry.com) run by mike@modern-industry.com
-- :money_with_wings: [ssb.celehner.com](https://ssb.celehner.com/), run by [@cel](mailto:cel@celehner.com) (@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)
-- :seedling: `eight45.net`, run by [@noffle](mailto:sww@eight45.net)
-- :globe_with_meridians: [pub.everlife.ai](http://pub.everlife.ai/), run by EverLife.AI ( @q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519 )
-- :butterfly: `butt.caasih.net`, run by [@caasi](https://github.com/caasi) (@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)
-
+|Pub Name|Operator|Contact|
+|--------|--------|-------|
+|[chaos.family](https://chaos.family)|@stv0g|https://chaos.social/@stv0g|
+|`many.butt.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
+|[pub.heropunch.io](https://pub.heropunch.io/)|[xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)|https://sunshinegardens.org/@xj9|
+|`one.butt.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
+|[4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080)|@arj|arj03@protonmail.ch|
+|`ssb.rootsystems.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
+|`ssb.mikey.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
+|`ssb.fluffel.io`|ssb@fluffel.io|ssb@fluffel.io|
+|[ssb.yuv.al](http://ssb.yuv.al)|[yuvadm](https://yuv.al)|contact info on https://yuv.al|
+|[ssb.modern-industry.com](http://ssb.modern-industry.com)|mike@modern-industry.com|mike@modern-industry.com|
+|:money_with_wings: [ssb.celehner.com](https://ssb.celehner.com/)|[@cel](@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)|cel@celehner.com|
+|[eight45.net](http://eight45.net)|[@noffle](mailto:sww@eight45.net)|sww@eight45.net|
+|[pub.everlife.ai](http://pub.everlife.ai/)|[EverLife.AI](@q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519)|???|
+|`butt.caasih.net`|@caasi [github](https://github.com/caasi), [ssb](@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)|???|
 
 ## Spotty Pubs
 
