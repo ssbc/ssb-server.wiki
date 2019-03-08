@@ -30,6 +30,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |[ssb.organicdesign.pub](https://ssb.organicdesign.pub)|[Aran](https://organicdesign.nz/aran) [@Aran](@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)|visit https://ssb.organicdesign.pub|
 |`qypea1.dyndns.info`|[DavidW](@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)| `qypea1.dyndns.info:8009:@6lOh+rLq4MQubPQoKenbB9ipq75NVc2FAjy30MTc08o=.ed25519~93RP4aT6YNm+7++Ab3VQd+w/CL2w6p8QuX7fRaUs9cY=`|
 |`publibertynetwork.tk`|[NCore](@ZHGhegofEa9G18wgPmmPfko9nF4QGlR/a9Ub2h92kBI=.ed25519)|`publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~8yDbHlogCKlu+tiDqIZIsHY0cAwyzV0A+c3FnwONTsA=`|
+|`ssb.yomills.com`|[dmamills](https://github.com/dmamills)|visit [ssb.yomills.com](http://ssb.yomills.com)|
 
 
 ## Private pubs
