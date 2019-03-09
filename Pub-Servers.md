@@ -31,7 +31,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`qypea1.dyndns.info`|[DavidW](@PZjQKGbh9KrWHAp1lo9nH/WXqGLp5rpqpVYLccJLkE4=.ed25519)| `qypea1.dyndns.info:8009:@6lOh+rLq4MQubPQoKenbB9ipq75NVc2FAjy30MTc08o=.ed25519~93RP4aT6YNm+7++Ab3VQd+w/CL2w6p8QuX7fRaUs9cY=`|
 |`publibertynetwork.tk`|[NCore](@ZHGhegofEa9G18wgPmmPfko9nF4QGlR/a9Ub2h92kBI=.ed25519)|`publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~8yDbHlogCKlu+tiDqIZIsHY0cAwyzV0A+c3FnwONTsA=`|
 |`ssb.yomills.com`|[dmamills](https://github.com/dmamills)|visit [ssb.yomills.com](http://ssb.yomills.com)|
-
+|`usw.ssbpeer.net`|[timjrobinson](https://github.com/timjrobinson)|`usw.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~QUE8KBMshrNjsQf/I2F599qgG2pKgnuuU90LgpcHZY4=`|
 
 ## Private pubs
 
