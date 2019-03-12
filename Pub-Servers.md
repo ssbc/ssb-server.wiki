@@ -32,6 +32,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`publibertynetwork.tk`|[NCore](@ZHGhegofEa9G18wgPmmPfko9nF4QGlR/a9Ub2h92kBI=.ed25519)|`publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~8yDbHlogCKlu+tiDqIZIsHY0cAwyzV0A+c3FnwONTsA=`|
 |`ssb.yomills.com`|[dmamills](https://github.com/dmamills)|visit [ssb.yomills.com](http://ssb.yomills.com)|
 |`usw.ssbpeer.net`|[timjrobinson](https://github.com/timjrobinson)|`usw.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~QUE8KBMshrNjsQf/I2F599qgG2pKgnuuU90LgpcHZY4=`|
+|`butt.caasih.net`|[@caasi](@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)|`butt.caasih.net:8008:@QIlKZ8DMw9XpjpRZ96RBLpfkLnOUZSqamC6WMddGh3I=.ed25519~kWsC1hvYxv49IYl2YGQPPLJYEbBjWDMWkndvNtFbeaM=`|
 
 ## Private pubs
 
@@ -52,7 +53,6 @@ You'll need to contact the owners of these pubs for an invite.
 |:money_with_wings: [ssb.celehner.com](https://ssb.celehner.com/)|[@cel](@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)|cel@celehner.com|
 |[eight45.net](http://eight45.net)|[@noffle](mailto:sww@eight45.net)|sww@eight45.net|
 |[pub.everlife.ai](http://pub.everlife.ai/)|[EverLife.AI](@q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519)|???|
-|`butt.caasih.net`|@caasi [github](https://github.com/caasi), [ssb](@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)|???|
 
 ## Spotty Pubs
 
