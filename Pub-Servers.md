@@ -33,6 +33,8 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`ssb.yomills.com`|[dmamills](https://github.com/dmamills)|visit [ssb.yomills.com](http://ssb.yomills.com)|
 |`usw.ssbpeer.net`|[timjrobinson](https://github.com/timjrobinson)|`usw.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~QUE8KBMshrNjsQf/I2F599qgG2pKgnuuU90LgpcHZY4=`|
 |`butt.caasih.net`|[@caasi](@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)|`butt.caasih.net:8008:@QIlKZ8DMw9XpjpRZ96RBLpfkLnOUZSqamC6WMddGh3I=.ed25519~kWsC1hvYxv49IYl2YGQPPLJYEbBjWDMWkndvNtFbeaM=`|
+|`pub.tachyon.software`|[hazebooth](https://github.com/hazebooth)|visit [pub.tachyon.software](http://pub.tachyon.software)|
+
 
 ## Private pubs
 
