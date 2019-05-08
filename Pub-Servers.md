@@ -72,7 +72,6 @@ You'll need to contact the owners of these pubs for an invite.
 - :sparkles: :globe_with_meridians: [pub.chuanyan.live](http://pub.chuanyan.live), run by [yiwang](http://github.com/yiwang)
 - **sb.gibberfish.org**, run by info@gibberfish.org
 `sb.gibberfish.org:8008:@tyk2ktCP/DoDkW0l3479p+GzoYCmlZCRkt8NHSp2BBg=.ed25519~Tsfr8uixxkJX5f7RYgMgUs3k3Mc56wRQN+LBC+olICM=`
-- [pub.verse.app](https://pub.verse.app), run by [verse](https://verse.app/)
 
 ## Full Pubs - At Member Capacity
 - :butterfly: [ssb.learningsocieties.org](http://ssb.learningsocieties.org/), run by [Ivar](mailto:ssb@learningsocieties.org)
