@@ -34,6 +34,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`butt.caasih.net`|[@caasi](@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)|`butt.caasih.net:8008:@QIlKZ8DMw9XpjpRZ96RBLpfkLnOUZSqamC6WMddGh3I=.ed25519~rbnx8u8T5SpxKl1h0GoAMXo27nhveNQwA8lnhc7+P8g=`|
 |`pub.tachyon.software`|[hazebooth](https://github.com/hazebooth)|visit [pub.tachyon.software](http://pub.tachyon.software)|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
+| `earth.netbros.net`|[Fastidious](https://github.com/Fastidious)|`earth.netbros.net:8008:@MOWycOyIwtKPBqHGRz1myutYvzBwVIuyDeQIs+fnaNg=.ed25519~8vPbOqkdhbF0nXnBNlT4zeMCColYoia8U9k0GAiPQnw=`|
 
 
 ## Private pubs
