@@ -29,6 +29,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |[zie.one](https://www.zie.one/en/ssb/)|[@zie](@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)|scroll to the bottom of https://www.zie.one/en/ssb/|
 |[ssb.organicdesign.pub](https://ssb.organicdesign.pub)|[Aran](https://organicdesign.nz/aran) [@Aran](@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)|visit https://ssb.organicdesign.pub|
 |[publibertynetwork.tk](http://publibertynetwork.tk)|[NCore](@ZHGhegofEa9G18wgPmmPfko9nF4QGlR/a9Ub2h92kBI=.ed25519)|`publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~UpF2HJplq13NoK33XysAbizDCDFjrgTcOQY/vWfA+88=`|
+| [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | visit [ssb-pub.picodevelopment.nl](https://ssb-pub.picodevelopment.nl/) |
 |`ssb.yomills.com`|[dmamills](https://github.com/dmamills)|visit [ssb.yomills.com](http://ssb.yomills.com)|
 |`usw.ssbpeer.net`|[timjrobinson](https://github.com/timjrobinson)|`usw.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~QUE8KBMshrNjsQf/I2F599qgG2pKgnuuU90LgpcHZY4=`|
 |`butt.caasih.net`|[@caasi](@eBfUJSE+FjbrG/HY3o4TwJD3wws/UxVtrIeDoHiM0ow=.ed25519)|`butt.caasih.net:8008:@QIlKZ8DMw9XpjpRZ96RBLpfkLnOUZSqamC6WMddGh3I=.ed25519~rbnx8u8T5SpxKl1h0GoAMXo27nhveNQwA8lnhc7+P8g=`|
