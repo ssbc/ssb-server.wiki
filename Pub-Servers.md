@@ -28,7 +28,6 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |--------|--------|-----------|
 |[zie.one](https://www.zie.one/en/ssb/)|[@zie](@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)|scroll to the bottom of https://www.zie.one/en/ssb/|
 |[ssb.organicdesign.pub](https://ssb.organicdesign.pub)|[Aran](https://organicdesign.nz/aran) [@Aran](@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)|Visit https://ssb.organicdesign.pub|
-|[publibertynetwork.tk](http://publibertynetwork.tk)|[NCore](@ZHGhegofEa9G18wgPmmPfko9nF4QGlR/a9Ub2h92kBI=.ed25519)|`publibertynetwork.tk:8008:@FWHrnoH/YwtiVSng8MiWrb6ekZDX9R+i3XlXLlmtaiE=.ed25519~UpF2HJplq13NoK33XysAbizDCDFjrgTcOQY/vWfA+88=`|
 | [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Visit [ssb-pub.picodevelopment.nl](https://ssb-pub.picodevelopment.nl/) |
 | [Bar Quark Rocks!](https://bar.quark.rocks/) | [@Fastidious](https://github.com/Fastidious) | Visit [Bar Quark Rocks!](https://bar.quark.rocks/) |
 |`ssb.yomills.com`|[dmamills](https://github.com/dmamills)|Visit [ssb.yomills.com](http://ssb.yomills.com)|
