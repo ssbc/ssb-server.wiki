@@ -55,6 +55,7 @@ You'll need to contact the owners of these pubs for an invite.
 |:money_with_wings: [ssb.celehner.com](https://ssb.celehner.com/)|[@cel](@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)|cel@celehner.com|
 |[eight45.net](http://eight45.net)|[@noffle](mailto:sww@eight45.net)|sww@eight45.net|
 |[pub.everlife.ai](http://pub.everlife.ai/)|[EverLife.AI](@q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519)|???|
+|```fyber.space```|[VI](https://blog.fyber.space/about.html)|Contact info on [VI's blog](https://blog.fyber.space/contact.html)|
 
 ## Spotty Pubs
 
