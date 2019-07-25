@@ -57,6 +57,8 @@ You'll need to contact the owners of these pubs for an invite.
 |[pub.everlife.ai](http://pub.everlife.ai/)|[EverLife.AI](@q68IdbW1X3mTYGyIp/Zt1NJtJLe61W5o6NFfmgvVMMc=.ed25519)|???|
 |```fyber.space```|[VI](https://blog.fyber.space/about.html)|Contact info on [VI's blog](https://blog.fyber.space/contact.html)|
 |`ssb.vexingworkshop.com`|[@signal9](https://letters.vexingworkshop.com)|adam@vexingworkshop.com|
+|[clever.girls~](http://scuttle.raptor.pizza)|[@teh.raptor~](https:raptor.pizza)|teh@raptor.pizza|
+
 
 ## Spotty Pubs
 
