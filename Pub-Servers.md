@@ -26,7 +26,6 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
-|[zie.one](https://www.zie.one/en/ssb/)|[@zie](@FcZCT4lCttqOUhIAyxi00ix2gjYJJ2E2FFekwN4/860=.ed25519)|scroll to the bottom of https://www.zie.one/en/ssb/|
 |[ssb.organicdesign.pub](https://ssb.organicdesign.pub)|[Aran](https://organicdesign.nz/aran) [@Aran](@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)|Visit https://ssb.organicdesign.pub|
 | [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Visit [ssb-pub.picodevelopment.nl](https://ssb-pub.picodevelopment.nl/) |
 | [Bar Quark Rocks!](https://bar.quark.rocks/) | [@Fastidious](https://github.com/Fastidious) | Visit [Bar Quark Rocks!](https://bar.quark.rocks/) |
