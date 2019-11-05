@@ -30,7 +30,6 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 | [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Visit [ssb-pub.picodevelopment.nl](https://ssb-pub.picodevelopment.nl/) |
 | [Bar Quark Rocks!](https://bar.quark.rocks/) | [@Fastidious](https://github.com/Fastidious) | Visit [Bar Quark Rocks!](https://bar.quark.rocks/) |
 |`ssb.yomills.com`|[dmamills](https://github.com/dmamills)|Visit [ssb.yomills.com](http://ssb.yomills.com)|
-|`ssb.dweb.tools`|[@Ace](@rUntanbH1/pIEpkuTGVokZIl+8u7jBuroTVraNpu1cE=.ed25519)| `ssb.dweb.tools:8008:@aWJxjhFFrzmwllUV8urXcsVGGvmc5SDxCwurMbsfiyM=.ed25519~QLb2kRexXKoSw+pU5hXQ3/LMIt0MS1bZZyO3ijOGBSs=` say hi in the #new-people channel|
 |`usw.ssbpeer.net`|[timjrobinson](https://github.com/timjrobinson)|`usw.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~QUE8KBMshrNjsQf/I2F599qgG2pKgnuuU90LgpcHZY4=`|
 |`pub.tachyon.software`|[hazebooth](https://github.com/hazebooth)|Visit [pub.tachyon.software](http://pub.tachyon.software)|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
