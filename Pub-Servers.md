@@ -30,9 +30,9 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 | [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Visit [ssb-pub.picodevelopment.nl](https://ssb-pub.picodevelopment.nl/) |
 | [Bar Quark Rocks!](https://bar.quark.rocks/) | [@Fastidious](https://github.com/Fastidious) | Visit [Bar Quark Rocks!](https://bar.quark.rocks/) |
 |`ssb.yomills.com`|[dmamills](https://github.com/dmamills)|Visit [ssb.yomills.com](http://ssb.yomills.com)|
-|`usw.ssbpeer.net`|[timjrobinson](https://github.com/timjrobinson)|`usw.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~QUE8KBMshrNjsQf/I2F599qgG2pKgnuuU90LgpcHZY4=`|
-|`us-east.ssbpeer.net`|[timjrobinson](https://github.com/timjrobinson)|`us-east.ssbpeer.net:8008:@sTO03jpVivj65BEAJMhlwtHXsWdLd9fLwyKAT1qAkc0=.ed25519~ylOZj1u4CtaUhvVafd0j1OI8Wz6ucI+ZW7U5bB2R0Qw=`|
-|`eu-west.ssbpeer.net`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~rLtaOp1E5eac4kfij9E1avcj8/gk97EgD+RA+8r9HJk=`|
+|`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~73jHtQt4RKhivII8xuu777hBcXisqsdQFu9Q6f57Pvo=`|
+|`SSB PeerNet US-East`|[timjrobinson](https://github.com/timjrobinson)|`us-east.ssbpeer.net:8008:@sTO03jpVivj65BEAJMhlwtHXsWdLd9fLwyKAT1qAkc0=.ed25519~ylOZj1u4CtaUhvVafd0j1OI8Wz6ucI+ZW7U5bB2R0Qw=`|
+|`SSB PeerNet EU-West`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~rLtaOp1E5eac4kfij9E1avcj8/gk97EgD+RA+8r9HJk=`|
 |`pub.tachyon.software`|[hazebooth](https://github.com/hazebooth)|Visit [pub.tachyon.software](http://pub.tachyon.software)|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
 
