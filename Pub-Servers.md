@@ -33,6 +33,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~F6cXW6IMaLPZXNNHTAq9UL70lc1w5qfFdQybHTWTwko=`|
 |`SSB PeerNet US-East`|[timjrobinson](https://github.com/timjrobinson)|`us-east.ssbpeer.net:8008:@sTO03jpVivj65BEAJMhlwtHXsWdLd9fLwyKAT1qAkc0=.ed25519~ylOZj1u4CtaUhvVafd0j1OI8Wz6ucI+ZW7U5bB2R0Qw=`|
 |`SSB PeerNet EU-West`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~rLtaOp1E5eac4kfij9E1avcj8/gk97EgD+RA+8r9HJk=`|
+|`Ace's Pub`|[Ace](@rUntanbH1/pIEpkuTGVokZIl+8u7jBuroTVraNpu1cE=.ed25519)|`ssb.dweb.tools:8008:@eFg4A4PYVdzu6fwzP0Xl1Iuv7FIhqyaaVWUlIOFkAZo=.ed25519~Rxm5G0B42TV1VrQJwpqc7C2KUbg+mIq3W0TsqabkU2A=`|
 |`pub.tachyon.software`|[hazebooth](https://github.com/hazebooth)|Visit [pub.tachyon.software](http://pub.tachyon.software)|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
 
