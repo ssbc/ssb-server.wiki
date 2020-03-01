@@ -27,7 +27,7 @@ The advantages are:
 
 # Public Rooms
 
-[787atxdotme](https://www.inadequate.net/787atxssb.html)
-Austin-based Scuttlebutt Room
-Visit [https://www.inadequate.net/787atxssb.html](https://www.inadequate.net/787atxssb.html)
-net:ssb-room.64-225-52-67.nip.io:8008~shs:uJXk9Aq2zRnIWUXipnDJkKsnLRzVoLGAY5SGaX3x1UY=:SSB+Room+PSK3TLYC2T86EHQCUHBUHASCASE18JBV24=
+[**787atxdotme**](https://www.inadequate.net/787atxssb.html) <br>
+Austin-based Scuttlebutt Room <br>
+Visit [https://www.inadequate.net/787atxssb.html](https://www.inadequate.net/787atxssb.html) <br>
+<code>``net:ssb-room.64-225-52-67.nip.io:8008~shs:uJXk9Aq2zRnIWUXipnDJkKsnLRzVoLGAY5SGaX3x1UY=:SSB+Room+PSK3TLYC2T86EHQCUHBUHASCASE18JBV24=</code>
