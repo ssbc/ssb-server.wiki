@@ -1,6 +1,6 @@
 # SSB Rooms
 
-This is an informal registry of SSB Rooms. Please add your own Room if you start one!
+This is an informal registry of [SSB Rooms](https://github.com/staltz/ssb-room). Please add your own Room if you start one!
 
 ## What is a Room?
 A Room is just like any other peer in the scuttlebutt network, that replicates feeds to other peers, except it also (generally):
@@ -22,6 +22,8 @@ The advantages are:
 * Openly available invites makes it easy to onboard people onto SSB
 * No concerns about hosting other people's data on the internet
 * The caveat is that you can only connect with accounts that are currently online in the same room. That said, you can still fetch the updates of an offline friend if another account online in the room also follows that offline friend.
+
+### Learn how to set up your own room: [https://github.com/staltz/ssb-room](https://github.com/staltz/ssb-room)
 
 # Public Rooms
 
