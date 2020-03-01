@@ -1,2 +1,31 @@
 # SSB Rooms
 
+This is an informal registry of SSB Rooms. Please add your own Room if you start one!
+
+## What is a Room?
+A Room is just like any other peer in the scuttlebutt network, that replicates feeds to other peers, except it also (generally):
+
+A server to find and connect to other SSB peers – a meeting place.
+
+* A Secure Scuttlebutt (SSB) server for your community
+* Friends currently online can connect to each other, bridged by the room server
+* No developer skills required to set up your own room
+* Comes with a friendly web page interface
+
+## How does this compare to SSB pubs?
+SSB Pubs are servers that hold copies of several SSB accounts, allowing you to sync with multiple friends, even if those friends are not currently online. Rooms are alternatives to Pubs that have an important difference: rooms do not store any user data, but instead allow currently online friends to connect to each other and synchronize their feeds.
+
+The advantages are:
+
+* Discover accounts that share a common interest with you
+* Choose who you want to connect with (helps avoid a sudden influx of many strangers)
+* Openly available invites makes it easy to onboard people onto SSB
+* No concerns about hosting other people's data on the internet
+* The caveat is that you can only connect with accounts that are currently online in the same room. That said, you can still fetch the updates of an offline friend if another account online in the room also follows that offline friend.
+
+# Public Rooms
+
+[787atxdotme](https://www.inadequate.net/787atxssb.html)
+Austin-based Scuttlebutt Room
+Visit [https://www.inadequate.net/787atxssb.html](https://www.inadequate.net/787atxssb.html)
+net:ssb-room.64-225-52-67.nip.io:8008~shs:uJXk9Aq2zRnIWUXipnDJkKsnLRzVoLGAY5SGaX3x1UY=:SSB+Room+PSK3TLYC2T86EHQCUHBUHASCASE18JBV24=
