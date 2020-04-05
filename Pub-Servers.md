@@ -26,6 +26,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
+|[gossip.noisebridge.info](https://gossip.noisebridge.info)|[Noisebridge Hackerspace](https://www.noisebridge.net/wiki/Unicorn) [@james.network](@1ywobRQqla7sPRHCk2iSf4DNRBYbryJiNadieQb0Ebg=.ed25519)|Visit https://www.noisebridge.net/wiki/Pub|
 |[ssb.organicdesign.pub](https://ssb.organicdesign.pub)|[Aran](https://organicdesign.nz/aran) [@Aran](@WeZBYERzjvfOVlgU7vMz7RSheqe4WaGEd87ewbMvnvQ=.ed25519)|Visit https://ssb.organicdesign.pub|
 | [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Visit [ssb-pub.picodevelopment.nl](https://ssb-pub.picodevelopment.nl/) |
 | [Bar Quark Rocks!](https://bar.quark.rocks/) | [@Fastidious](https://github.com/Fastidious) | Visit [Bar Quark Rocks!](https://bar.quark.rocks/) |
