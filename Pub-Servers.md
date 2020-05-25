@@ -37,7 +37,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`pub.tachyon.software`|[hazebooth](https://github.com/hazebooth)|Visit [pub.tachyon.software](http://pub.tachyon.software)|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
 |`scuttle.us`|[@Ryan](@fU1K1KKj/iU0dAYwzRtObPcKY3niRmsrpl4wkxrVj9g=.ed25519)|`scuttle.us:8008:@ihnyNrsm+7pqHkhnF4u5CkU5VSGlK6YNqRDfHwiUPWM=.ed25519~qdS6CdOhqE1oyNL6d8VfGDrD9/VJDPoKQ7twlcQNaHc=`|
-|`Lohn's Pub`|[@lohn](@7+FhixwA4zc2+54B11fAU2pOfp17bEm63xirQ64iWBs=.ed25519)|`p.lo.hn:8007:@2Fm2cN/pPqfmr2ZZIJYpZI16f1JVoEmN8lOW806BmAo=.ed25519~z2DJeqOvJRtYkAESwLAF79FZR2FEJ+phwAYYXUMh90M=`|
+|`Lohn's Pub`|[@lohn](@7+FhixwA4zc2+54B11fAU2pOfp17bEm63xirQ64iWBs=.ed25519)|`lo.hn:8007:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~cnAXdSdM2gkuobvfmOQNEaiXFz4j62gwyA/6x2fKEa4=`|
 
 ## Private pubs
 
@@ -74,7 +74,7 @@ You'll need to contact the owners of these pubs for an invite.
 `pub.hacky.af:30434:@VqbBx7dr72FQwO5ztq4FULpareSMFSwegY1Ruh7XpjA=.ed25519~fvs5DS7+n+WL0TjLCIZNBLgkLrI7JR8oP6zo0lp/+tc=`
 - [ssb.nz](https://ssb.nz), run by [@gardner](https://twitter.com/gar)
 `ssb.nz:8008:@1nAjeL2XLsRDNJq0qerwfVFc4rFkqeHiTcNeQnJeROc=.ed25519~/TGVx07u9rKZL1EKzNFni8i0AnwPJ5JngxBxb9WsaSQ=`
-- :sparkles: :globe_with_meridians: [ssbagents.southcentralus.cloudapp.azure.com](http://ssbagents.southcentralus.cloudapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
+- :sparkles: :globe_with_meridians: [ssbagents.southcentralus.buttapp.azure.com](http://ssbagents.southcentralus.buttapp.azure.com), run by [FractalBlocks](https://fractalblocks.com)
 - :sparkles: :globe_with_meridians: [136.145.231.10/](http://136.145.231.10/), run by [@humberto-ortiz](https://github.com/humberto-ortiz)
 - :sparkles: :globe_with_meridians: [pub.base48.cz](http://pub.base48.cz/), run by [@JacobCZ](https://github.com/jacobcz)
 - :sparkles: :globe_with_meridians: [pub.chuanyan.live](http://pub.chuanyan.live), run by [yiwang](http://github.com/yiwang)
