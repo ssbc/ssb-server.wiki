@@ -50,7 +50,6 @@ You'll need to contact the owners of these pubs for an invite.
 |`many.butt.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
 |[pub.heropunch.io](https://pub.heropunch.io/)|[xj9](https://sunshinegardens.org/@xj9) and [heropunch](https://heropunch.io)|https://sunshinegardens.org/@xj9|
 |`one.butt.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
-|[4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion](http://4fqstkswahy3n7mupr2gvvp2qcsp6juwzn3mnqvhkaixxepvxrrtfbid.onion:8080)|@arj|arj03@protonmail.ch|
 |`ssb.rootsystems.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
 |`ssb.mikey.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
 |`ssb.fluffel.io`|ssb@fluffel.io|ssb@fluffel.io|
