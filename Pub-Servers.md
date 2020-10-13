@@ -22,7 +22,9 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 ## Public pubs
 
-***Please don't just choose the first pub in the list!*** *In order to spread out the load of new users and not overwhelm any volunteer's pub server, select one further down the list or at random.*
+As of 2020-10-12, all public pubs are offline, due to a [bug in ssb-server](https://viewer.scuttlebot.io/%255JJIwkud9hizK8Bb2WYznfgKnRyHhrG5YBbw830d68Y%3D.sha256).
+
+## Public pubs (offline)
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
