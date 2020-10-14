@@ -39,4 +39,4 @@ Visit [https://ssb-room.lo.hn](https://ssb-room.lo.hn) <br>
 
 [**PicoRoom**](https://ssb-room.picodevelopment.nl/) <br>
 [@hendrikPeter](https://viewer.scuttlebot.io/@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519)'s Public Scuttlebutt Room for tech, development and/or design interested butts<br>
-Visit [https://ssb-room.picodevelopment.nl](https://ssb-room.picodevelopment.nl)
+Visit [https://picoroom.hendrikpeter.net](https://picoroom.hendrikpeter.net)
