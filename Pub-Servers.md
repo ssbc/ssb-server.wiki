@@ -43,7 +43,7 @@ You'll need to contact the owners of these pubs for an invite.
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
 |[gossip.noisebridge.info](https://gossip.noisebridge.info)|[Noisebridge Hackerspace](https://www.noisebridge.net/wiki/Unicorn) [@james.network](@1ywobRQqla7sPRHCk2iSf4DNRBYbryJiNadieQb0Ebg=.ed25519)|Visit https://www.noisebridge.net/wiki/Pub|
-| [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Replaced with room, Visit picoroom.hendrikpeter.net](https://picoroom.hendrikpeter.net) |
+| [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Replaced with room, Visit [picoroom.hendrikpeter.net](https://picoroom.hendrikpeter.net) |
 |`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~F6cXW6IMaLPZXNNHTAq9UL70lc1w5qfFdQybHTWTwko=`|
 |`SSB PeerNet US-East`|[timjrobinson](https://github.com/timjrobinson)|`us-east.ssbpeer.net:8008:@sTO03jpVivj65BEAJMhlwtHXsWdLd9fLwyKAT1qAkc0=.ed25519~ylOZj1u4CtaUhvVafd0j1OI8Wz6ucI+ZW7U5bB2R0Qw=`|
 |`SSB PeerNet EU-West`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~rLtaOp1E5eac4kfij9E1avcj8/gk97EgD+RA+8r9HJk=`|
