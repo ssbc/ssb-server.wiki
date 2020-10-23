@@ -24,7 +24,6 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
-| benedict.social | jstaab | 138.197.206.77:8008:@2V6PCG/pCrc8RHk9C/ByfkrJUKHNAuvCM92IMjM58sc=.ed25519~zWoGNaoVYLNySVgqhTwHLAEhcs9P0LBGLUWb1abdOzk= |
 | scuttlebutt.de | SolSoCoG | scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~Ne5DkKZ7Wb188lKoLp5yUknduN4SVBByWJOVgMyALcs= |
 
 
