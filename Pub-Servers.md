@@ -24,6 +24,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
+| benedict.social | jstaab | 138.197.206.77:8008:@2V6PCG/pCrc8RHk9C/ByfkrJUKHNAuvCM92IMjM58sc=.ed25519~zWoGNaoVYLNySVgqhTwHLAEhcs9P0LBGLUWb1abdOzk= |
 
 
 Some public pubs previously listed here are offline due to a [bug in ssb-server](https://viewer.scuttlebot.io/%255JJIwkud9hizK8Bb2WYznfgKnRyHhrG5YBbw830d68Y%3D.sha256).
