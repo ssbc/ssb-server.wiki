@@ -24,7 +24,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
-| scuttlebutt.de | SolSoCoG | scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~Ne5DkKZ7Wb188lKoLp5yUknduN4SVBByWJOVgMyALcs= |
+| scuttlebutt.de | SolSoCoG | scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~iyaCpZ0co863K9aF+b7j8BnnHfwY65dGeX6Dh2nXs3c= |
 
 
 Some public pubs previously listed here are offline due to a [bug in ssb-server](https://viewer.scuttlebot.io/%255JJIwkud9hizK8Bb2WYznfgKnRyHhrG5YBbw830d68Y%3D.sha256).
