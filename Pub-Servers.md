@@ -54,7 +54,7 @@ You'll need to contact the owners of these pubs for an invite.
 |`SSB PeerNet EU-West`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~rLtaOp1E5eac4kfij9E1avcj8/gk97EgD+RA+8r9HJk=`|
 |`Ace's Pub`|[Ace](@rUntanbH1/pIEpkuTGVokZIl+8u7jBuroTVraNpu1cE=.ed25519)|`ssb.dweb.tools:8008:@eFg4A4PYVdzu6fwzP0Xl1Iuv7FIhqyaaVWUlIOFkAZo=.ed25519~Rxm5G0B42TV1VrQJwpqc7C2KUbg+mIq3W0TsqabkU2A=`|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
-|`scuttle.us`|[@Ryan](https://keybase.io/ryan_singer)|`scuttle.us:8008:@ihnyNrsm+7pqHkhnF4u5CkU5VSGlK6YNqRDfHwiUPWM=.ed25519~qdS6CdOhqE1oyNL6d8VfGDrD9/VJDPoKQ7twlcQNaHc=`|
+|`scuttle.us`|[@Ryan](https://keybase.io/ryan_singer)|`scuttle.us:8008:@gJoBwg6GcBihu+4OzulXyL+38f1ZGfVjXP+ehWEnraQ=.ed25519~CnNm4i7izSMTth5/QD8tKtP3rRnRBswNc9X31CqcfC8=`|
 |`Lohn's Pub`|[@lohn](@7+FhixwA4zc2+54B11fAU2pOfp17bEm63xirQ64iWBs=.ed25519)|`lo.hn:8007:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~cnAXdSdM2gkuobvfmOQNEaiXFz4j62gwyA/6x2fKEa4=`|
 | Native Zone | [@fullakingi](https://www.kingigilbert.com) | `pub.native.zone:8008:@WNjv9pzVPmf7/5Jyi18YBdDtMtUjbIt1kBr5iCqwvlw=.ed25519~l6JXWhbROdiszHZmOf78XBEczuGmEhDxWJjG++bPl7Q=`|
 |[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
