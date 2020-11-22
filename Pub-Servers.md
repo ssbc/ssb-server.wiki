@@ -30,9 +30,6 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`SSB PeerNet US-East`|[timjrobinson](https://github.com/timjrobinson)|`us-east.ssbpeer.net:8008:@sTO03jpVivj65BEAJMhlwtHXsWdLd9fLwyKAT1qAkc0=.ed25519~sXFc5taUA7dpGTJITZVDCRy2A9jmkVttsr107+ufInU=`|
 |`SSB PeerNet EU-West`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~QdzkKwF9I9C7p1Xv9JYnOIYxtHm3lXXNT9cZLDc9esE=`|
 
-
-Some public pubs previously listed here are offline due to a [bug in ssb-server](https://viewer.scuttlebot.io/%255JJIwkud9hizK8Bb2WYznfgKnRyHhrG5YBbw830d68Y%3D.sha256).
-
 ## Private pubs
 
 You'll need to contact the owners of these pubs for an invite.
