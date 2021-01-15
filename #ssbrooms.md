@@ -35,8 +35,10 @@ Visit [https://www.inadequate.net/787atxssb.html](https://www.inadequate.net/787
 [**Lohn's Room**](https://ssb-room.lo.hn) <br>
 Lohn Public Scuttlebutt Room <br>
 Visit [https://ssb-room.lo.hn](https://ssb-room.lo.hn) <br>
-<code>net:ssb-room.lo.hn:8006~shs:4FiUoVBSr0Byo2njngIrqUDs2QJOEzALzysYIuqQ4zA=:SSB+Room+PSK3TLYC2T86EHQCUHBUHASCASE18JBV24=</code>
+<code>net:ssb-room.lo.hn:8006~shs:4FiUoVBSr0Byo2njngIrqUDs2QJOEzALzysYIuqQ4zA=:SSB+Room+PSK3TLYC2T86EHQCUHBUHASCASE18JBV24=</code>  
+Room maintainer short-id: `@QlCTpvY7p9t`
 
 [**PicoRoom**](https://picoroom.hendrikpeter.net) <br>
 [@hendrikPeter](https://viewer.scuttlebot.io/@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519)'s Public Scuttlebutt Room for tech, development and/or design interested butts<br>
-Visit [https://picoroom.hendrikpeter.net](https://picoroom.hendrikpeter.net)
+Visit [https://picoroom.hendrikpeter.net](https://picoroom.hendrikpeter.net)  
+Room maintainer short-id: `@Bp5Z5TQKv6E`
