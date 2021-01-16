@@ -42,3 +42,8 @@ Room maintainer short-id: `@QlCTpvY7p9t`
 [@hendrikPeter](https://viewer.scuttlebot.io/@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519)'s Public Scuttlebutt Room for tech, development and/or design interested butts<br>
 Visit [https://picoroom.hendrikpeter.net](https://picoroom.hendrikpeter.net)  
 Room maintainer short-id: `@Bp5Z5TQKv6E`
+
+[**Pluto**](https://pluto.myoort.net) <br>
+A public room with a dedicated onboarding greeter account <br>
+Visit [https://pluto.myoort.net](https://pluto.myoort.net) <br>
+Room maintainer: [Tycho](@a0jDvmGAU5ZggpHWICUpBWxcM2LnM380krrqdShmGbs=.ed25519)
