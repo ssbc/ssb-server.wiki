@@ -46,4 +46,4 @@ Room maintainer short-id: `@Bp5Z5TQKv6E`
 [**Pluto**](https://pluto.myoort.net) <br>
 A public room with a dedicated onboarding greeter account <br>
 Visit [https://pluto.myoort.net](https://pluto.myoort.net) <br>
-Room maintainer: [Tycho](@a0jDvmGAU5ZggpHWICUpBWxcM2LnM380krrqdShmGbs=.ed25519)
+Room maintainer: `Tycho @a0jDvmGAU5ZggpHWICUpBWxcM2LnM380krrqdShmGbs=.ed25519`
