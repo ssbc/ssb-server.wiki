@@ -32,7 +32,6 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`SSB PeerNet EU-West`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~QdzkKwF9I9C7p1Xv9JYnOIYxtHm3lXXNT9cZLDc9esE=`|
 |`Lohn's Pub`|[@lohn](https://github.com/lohn)|`ssb.lo.hn:8008:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~cnAXdSdM2gkuobvfmOQNEaiXFz4j62gwyA/6x2fKEa4=`|
 |[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
-|[pub.42con.org](https://42con.org) | [@stryngs](https://github.com/stryngs) | `pub.42con.org:8008:@Zf/mTmJD6aE7EjaGdthVaUm0yeEB6DZIacDp5BF0DFc=.ed25519~Ah7tMCJ2w9YM0jcZXU7KBw4rdS+fpUVffw8/g74GzfM=` |
 |[pub1.upsocial.com](https://upsocial.com) | [@freedomrules](https://github.com/freedomrules) | `pub1.upsocial.com:8008:@gjlNF5Cyw3OKZxEoEpsVhT5Xv3HZutVfKBppmu42MkI=.ed25519~lMd6f4nnmBZEZSavAl4uahl+feajLUGqu8s2qdoTLi8=` |
 |[Free State Project](https://fsp.org) Pub | [@DenisGoddard](https://github.com/denisgoddard) | Visit [fsp-pub.net](https://fsp-pub.net/)|
 
