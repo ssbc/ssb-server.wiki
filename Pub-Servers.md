@@ -24,7 +24,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
-|[gossip.noisebridge.info](https://www.noisebridge.net/wiki/Pub)|[Noisebridge Hackerspace](https://www.noisebridge.net/wiki/Unicorn) [@james.network](https://james.network)|`gossip.noisebridge.info:8008:@2NANnQVdsoqk0XPiJG2oMZqaEpTeoGrxOHJkLIqs7eY=.ed25519~4aAARkEF9pJAsOm8RvK9ZDGrGQj6oYopuOuwpnAdk1U=`|
+|[gossip.noisebridge.info](https://www.noisebridge.net/wiki/Pub)|[Noisebridge Hackerspace](https://www.noisebridge.net/wiki/Unicorn) [@james.network](https://james.network)|`gossip.noisebridge.info:8008:@2NANnQVdsoqk0XPiJG2oMZqaEpTeoGrxOHJkLIqs7eY=.ed25519~JWTC6+rPYPW5b5zCion0gqjcJs35h6JKpUrQoAKWgJ4=`|
 |`scuttlebutt.de`|[SolSoCoG](https://solsocog.de/impressum)|`scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~iyaCpZ0co863K9aF+b7j8BnnHfwY65dGeX6Dh2nXs3c=`|
 |`scuttle.us`|[@Ryan](https://keybase.io/ryan_singer)|`scuttle.us:8008:@WqcuCOIpLtXFRw/9vOAQJti8avTZ9vxT9rKrPo8qG6o=.ed25519~/ZUi9Chpl0g1kuWSrmehq2EwMQeV0Pd+8xw8XhWuhLE=`|
 |`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~93QhY7Kj3BeunSrMGrvGwtEMn7q2bHKKhb79hAnrnzQ=`|
