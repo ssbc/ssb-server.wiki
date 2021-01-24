@@ -27,7 +27,6 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |[gossip.noisebridge.info](https://www.noisebridge.net/wiki/Pub)|[Noisebridge Hackerspace](https://www.noisebridge.net/wiki/Unicorn) [@james.network](https://james.network)|`gossip.noisebridge.info:8008:@2NANnQVdsoqk0XPiJG2oMZqaEpTeoGrxOHJkLIqs7eY=.ed25519~JWTC6+rPYPW5b5zCion0gqjcJs35h6JKpUrQoAKWgJ4=`|
 |`scuttle.us`|[@Ryan](https://keybase.io/ryan_singer)|`scuttle.us:8008:@WqcuCOIpLtXFRw/9vOAQJti8avTZ9vxT9rKrPo8qG6o=.ed25519~/ZUi9Chpl0g1kuWSrmehq2EwMQeV0Pd+8xw8XhWuhLE=`|
 |`SSB PeerNet US-East`|[timjrobinson](https://github.com/timjrobinson)|`us-east.ssbpeer.net:8008:@sTO03jpVivj65BEAJMhlwtHXsWdLd9fLwyKAT1qAkc0=.ed25519~sXFc5taUA7dpGTJITZVDCRy2A9jmkVttsr107+ufInU=`|
-|`Lohn's Pub`|[@lohn](https://github.com/lohn)|`ssb.lo.hn:8018:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~cnAXdSdM2gkuobvfmOQNEaiXFz4j62gwyA/6x2fKEa4=`|
 |[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
 |[pub1.upsocial.com](https://upsocial.com) | [@freedomrules](https://github.com/freedomrules) | `pub1.upsocial.com:8008:@gjlNF5Cyw3OKZxEoEpsVhT5Xv3HZutVfKBppmu42MkI=.ed25519~lMd6f4nnmBZEZSavAl4uahl+feajLUGqu8s2qdoTLi8=` |
 
@@ -49,6 +48,7 @@ You'll need to contact the owners of these pubs for an invite.
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
+|`Lohn's Pub`|[@lohn](https://github.com/lohn)|`ssb.lo.hn:8018:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~cnAXdSdM2gkuobvfmOQNEaiXFz4j62gwyA/6x2fKEa4=`|
 | [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Replaced with room, Visit [picoroom.hendrikpeter.net](https://picoroom.hendrikpeter.net) |
 |`Ace's Pub`|[Ace](@rUntanbH1/pIEpkuTGVokZIl+8u7jBuroTVraNpu1cE=.ed25519)|`ssb.dweb.tools:8008:@eFg4A4PYVdzu6fwzP0Xl1Iuv7FIhqyaaVWUlIOFkAZo=.ed25519~Rxm5G0B42TV1VrQJwpqc7C2KUbg+mIq3W0TsqabkU2A=`|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
