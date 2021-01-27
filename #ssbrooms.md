@@ -47,3 +47,8 @@ Room maintainer short-id: `@Bp5Z5TQKv6E`
 A public room with a dedicated onboarding greeter account <br>
 Visit [https://pluto.myoort.net](https://pluto.myoort.net) <br>
 Room maintainer: `Tycho @a0jDvmGAU5ZggpHWICUpBWxcM2LnM380krrqdShmGbs=.ed25519`
+
+[**ssb-room.j-serv.de**](http://ssb-room.j-serv.de) <br>
+Public room to support connectivity of the Scuttleverse <br>
+Visit [ssb-room.j-serv.de](http://ssb-room.j-serv.de) <br>
+Room maintainer: `@+pY9goiTAmglEUMx+eXx2MpRExAY73C3RVGPy7QxrqQ=.ed25519`
