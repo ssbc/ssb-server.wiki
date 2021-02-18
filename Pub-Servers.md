@@ -29,8 +29,8 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |`SSB PeerNet US-East`|[timjrobinson](https://github.com/timjrobinson)|`us-east.ssbpeer.net:8008:@sTO03jpVivj65BEAJMhlwtHXsWdLd9fLwyKAT1qAkc0=.ed25519~sXFc5taUA7dpGTJITZVDCRy2A9jmkVttsr107+ufInU=`|
 |[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
 |[pub1.upsocial.com](https://upsocial.com) | [@freedomrules](https://github.com/freedomrules) | `pub1.upsocial.com:8008:@gjlNF5Cyw3OKZxEoEpsVhT5Xv3HZutVfKBppmu42MkI=.ed25519~lMd6f4nnmBZEZSavAl4uahl+feajLUGqu8s2qdoTLi8=` |
-|`Lohn's Pub`|[@lohn](https://github.com/lohn)|`p.lo.hn:8018:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~z3m4ttJdI4InHkCtchxTu26kKqOfKk4woBb1TtPeA/s=`|
-|`scuttlebutt.de`|[SolSoCoG](https://solsocog.de/impressum)|`scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~iyaCpZ0co863K9aF+b7j8BnnHfwY65dGeX6Dh2nXs3c=`|
+
+*Note: If a pub follows over 400 people, please move it down to the "Very big pubs" list below*
 
 ## Private pubs
 
@@ -42,6 +42,15 @@ You'll need to contact the owners of these pubs for an invite.
 |`one.butt.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
 |`ssb.mikey.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
 |:money_with_wings: [ssb.celehner.com](https://ssb.celehner.com/)|[@cel](@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)|cel@celehner.com|
+
+## Very big pubs
+
+:warning: *Warning: while it technically works to use an invite to these pubs, you'll likely have a bad time if you do due to their size (lots of stuff to download, risk for bots/spammers/assholes)* :warning:
+
+|Pub Name|Operator|Invite Code|
+|--------|--------|-----------|
+|`scuttlebutt.de`|[SolSoCoG](https://solsocog.de/impressum)|`scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~iyaCpZ0co863K9aF+b7j8BnnHfwY65dGeX6Dh2nXs3c=`|
+|`Lohn's Pub`|[@lohn](https://github.com/lohn)|`p.lo.hn:8018:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~z3m4ttJdI4InHkCtchxTu26kKqOfKk4woBb1TtPeA/s=`|
 
 ## Full Pubs - At Member Capacity
 - :butterfly: [ssb.learningsocieties.org](http://ssb.learningsocieties.org/), run by [Ivar](mailto:ssb@learningsocieties.org)
