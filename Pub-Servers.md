@@ -26,6 +26,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |--------|--------|-----------|
 |`scuttle.us`|[@Ryan](https://keybase.io/ryan_singer)|`scuttle.us:8008:@WqcuCOIpLtXFRw/9vOAQJti8avTZ9vxT9rKrPo8qG6o=.ed25519~/ZUi9Chpl0g1kuWSrmehq2EwMQeV0Pd+8xw8XhWuhLE=`|
 |[pub1.upsocial.com](https://upsocial.com) | [@freedomrules](https://github.com/freedomrules) | `pub1.upsocial.com:8008:@gjlNF5Cyw3OKZxEoEpsVhT5Xv3HZutVfKBppmu42MkI=.ed25519~lMd6f4nnmBZEZSavAl4uahl+feajLUGqu8s2qdoTLi8=` |
+|[Monero Pub](https://xmr-pub.org) Pub | [@DenisGoddard](https://github.com/Orville2112) | `xmr-pub.net:8008:@5hTpvduvbDyMLN2IdzDKa7nx7PSem9co3RsOmZoyyCM=.ed25519~vQU+r2HUd6JxPENSinUWdfqrJLlOqXiCbzHoML9iVN4=` |
 
 *Note: If a pub follows over 500 people, please move it down to the "Very big pubs" list below*
 
@@ -65,4 +66,3 @@ You'll need to contact the owners of these pubs for an invite.
 | Native Zone | [@fullakingi](https://www.kingigilbert.com) | `pub.native.zone:8008:@WNjv9pzVPmf7/5Jyi18YBdDtMtUjbIt1kBr5iCqwvlw=.ed25519~l6JXWhbROdiszHZmOf78XBEczuGmEhDxWJjG++bPl7Q=`|
 |`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~93QhY7Kj3BeunSrMGrvGwtEMn7q2bHKKhb79hAnrnzQ=`|
 |`SSB PeerNet EU-West`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~QdzkKwF9I9C7p1Xv9JYnOIYxtHm3lXXNT9cZLDc9esE=`|
-|[Free State Project](https://fsp.org) Pub | [@DenisGoddard](https://github.com/denisgoddard) | Visit [fsp-pub.net](https://fsp-pub.net/)|
