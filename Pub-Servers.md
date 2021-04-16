@@ -28,6 +28,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |[pub1.upsocial.com](https://upsocial.com) | [@freedomrules](https://github.com/freedomrules) | `pub1.upsocial.com:8008:@gjlNF5Cyw3OKZxEoEpsVhT5Xv3HZutVfKBppmu42MkI=.ed25519~lMd6f4nnmBZEZSavAl4uahl+feajLUGqu8s2qdoTLi8=` |
 |[Monero Pub](https://xmr-pub.net) | [@Denis](https://github.com/Orville2112) | `xmr-pub.net:8008:@5hTpvduvbDyMLN2IdzDKa7nx7PSem9co3RsOmZoyyCM=.ed25519~vQU+r2HUd6JxPENSinUWdfqrJLlOqXiCbzHoML9iVN4=` |
 |[FreeSocial](https://freesocial.co) | [@Jarland](https://github.com/mxroute) | `pub.freesocial.co:8008:@ofYKOy2p9wsaxV73GqgOyh6C6nRGFM5FyciQyxwBd6A=.ed25519~ye9Z808S3KPQsV0MWr1HL0/Sh8boSEwW+ZK+8x85u9w=` |
+|`ssb.vpn.net.br`|[@coffeverton](https://about.me/coffeverton)|`ssb.vpn.net.br:8008:@ze8nZPcf4sbdULvknEFOCbVZtdp7VRsB95nhNw6/2YQ=.ed25519~D0blTolH3YoTwSAkY5xhNw8jAOjgoNXL/+8ZClzr0io=`|
 
 *Note: If a pub follows over 500 people, please move it down to the "Very big pubs" list below*
 
