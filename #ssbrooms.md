@@ -32,10 +32,11 @@ Austin-based Scuttlebutt Room <br>
 Visit [https://www.inadequate.net/787atxssb.html](https://www.inadequate.net/787atxssb.html) <br>
 <code>net:ssb-room.64-225-52-67.nip.io:8008~shs:uJXk9Aq2zRnIWUXipnDJkKsnLRzVoLGAY5SGaX3x1UY=:SSB+Room+PSK3TLYC2T86EHQCUHBUHASCASE18JBV24=</code>
 
-[**Lohn's Room**](https://ssb-room.lo.hn) <br>
+[**Lohn's Room**](https://ssb-room.lohn.in) <br>
 Lohn Public Scuttlebutt Room <br>
-Visit [https://ssb-room.lo.hn](https://ssb-room.lo.hn) <br>
-<code>net:ssb-room.lo.hn:8006~shs:4FiUoVBSr0Byo2njngIrqUDs2QJOEzALzysYIuqQ4zA=:SSB+Room+PSK3TLYC2T86EHQCUHBUHASCASE18JBV24=</code>  
+**NEW ADDRESS**
+Visit [https://ssb-room.lohn.in](https://ssb-room.lohn.in) <br>
+<code>net:ssb-room.lohn.in:8006~shs:4FiUoVBSr0Byo2njngIrqUDs2QJOEzALzysYIuqQ4zA=:SSB+Room+PSK3TLYC2T86EHQCUHBUHASCASE18JBV24=</code>  
 Room maintainer short-id: `@QlCTpvY7p9t`
 
 [**PicoRoom**](https://picoroom.hendrikpeter.net) <br>
