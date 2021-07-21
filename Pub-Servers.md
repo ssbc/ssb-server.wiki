@@ -53,7 +53,7 @@ You'll need to contact the owners of these pubs for an invite.
 |`scuttlebutt.de`|[SolSoCoG](https://solsocog.de/impressum)|`scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~iyaCpZ0co863K9aF+b7j8BnnHfwY65dGeX6Dh2nXs3c=`|
 |`Lohn's Pub`|[@lohn](https://github.com/lohn)|`p.lohn.in:8018:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~z3m4ttJdI4InHkCtchxTu26kKqOfKk4woBb1TtPeA/s=`|
 |[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
-|`SSB PeerNet US-East`|[timjrobinson](https://github.com/timjrobinson)|`us-east.ssbpeer.net:8008:@sTO03jpVivj65BEAJMhlwtHXsWdLd9fLwyKAT1qAkc0=.ed25519~sXFc5taUA7dpGTJITZVDCRy2A9jmkVttsr107+ufInU=`|
+|`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~93QhY7Kj3BeunSrMGrvGwtEMn7q2bHKKhb79hAnrnzQ=`|
 
 ## Full Pubs - At Member Capacity
 - :butterfly: [ssb.learningsocieties.org](http://ssb.learningsocieties.org/), run by [Ivar](mailto:ssb@learningsocieties.org)
@@ -66,5 +66,4 @@ You'll need to contact the owners of these pubs for an invite.
 |`Ace's Pub`|[Ace](@rUntanbH1/pIEpkuTGVokZIl+8u7jBuroTVraNpu1cE=.ed25519)|`ssb.dweb.tools:8008:@eFg4A4PYVdzu6fwzP0Xl1Iuv7FIhqyaaVWUlIOFkAZo=.ed25519~Rxm5G0B42TV1VrQJwpqc7C2KUbg+mIq3W0TsqabkU2A=`|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
 | Native Zone | [@fullakingi](https://www.kingigilbert.com) | `pub.native.zone:8008:@WNjv9pzVPmf7/5Jyi18YBdDtMtUjbIt1kBr5iCqwvlw=.ed25519~l6JXWhbROdiszHZmOf78XBEczuGmEhDxWJjG++bPl7Q=`|
-|`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~93QhY7Kj3BeunSrMGrvGwtEMn7q2bHKKhb79hAnrnzQ=`|
-|`SSB PeerNet EU-West`|[timjrobinson](https://github.com/timjrobinson)|`eu-west.ssbpeer.net:8008:@4TG/WLESyhThgTvmi5W3baX//tbF0HyskFprREqHbyc=.ed25519~QdzkKwF9I9C7p1Xv9JYnOIYxtHm3lXXNT9cZLDc9esE=`|
+
