@@ -45,7 +45,6 @@ You'll need to contact the owners of these pubs for an invite.
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
-|`scuttlebutt.de`|[SolSoCoG](https://solsocog.de/impressum)|`scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~iyaCpZ0co863K9aF+b7j8BnnHfwY65dGeX6Dh2nXs3c=`|
 |`scuttle.us`|[@Ryan](https://keybase.io/ryan_singer)|`scuttle.us:8008:@WqcuCOIpLtXFRw/9vOAQJti8avTZ9vxT9rKrPo8qG6o=.ed25519~/ZUi9Chpl0g1kuWSrmehq2EwMQeV0Pd+8xw8XhWuhLE=`|
 |[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
 |`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~93QhY7Kj3BeunSrMGrvGwtEMn7q2bHKKhb79hAnrnzQ=`|
@@ -66,3 +65,4 @@ You'll need to contact the owners of these pubs for an invite.
 |`ssb.vpn.net.br`|[@coffeverton](https://about.me/coffeverton)|`ssb.vpn.net.br:8008:@ze8nZPcf4sbdULvknEFOCbVZtdp7VRsB95nhNw6/2YQ=.ed25519~D0blTolH3YoTwSAkY5xhNw8jAOjgoNXL/+8ZClzr0io=`|
 |`Lohn's Pub`|[@lohn](https://github.com/lohn)|`p.lohn.in:8018:@LohnKVll9HdLI3AndEc4zwGtfdF/J7xC7PW9B/JpI4U=.ed25519~z3m4ttJdI4InHkCtchxTu26kKqOfKk4woBb1TtPeA/s=`|
 |[gossip.noisebridge.info](https://www.noisebridge.net/wiki/Pub)|[Noisebridge Hackerspace](https://www.noisebridge.net/wiki/Unicorn) [@james.network](https://james.network)|`gossip.noisebridge.info:8008:@2NANnQVdsoqk0XPiJG2oMZqaEpTeoGrxOHJkLIqs7eY=.ed25519~JWTC6+rPYPW5b5zCion0gqjcJs35h6JKpUrQoAKWgJ4=`|
+|`scuttlebutt.de`|[SolSoCoG](https://solsocog.de/impressum)|`scuttlebutt.de:8008:@yeh/GKxlfhlYXSdgU7CRLxm58GC42za3tDuC4NJld/k=.ed25519~iyaCpZ0co863K9aF+b7j8BnnHfwY65dGeX6Dh2nXs3c=`|
