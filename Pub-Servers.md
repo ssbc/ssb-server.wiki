@@ -33,7 +33,7 @@ Mushroom Pub | [Planetary.social](https://planetary.social) | "fungi.planetary.p
 Cooking Pub | [Planetary.social](https://planetary.social) | "cooking.planetary.pub:8008:@8oxL9ddFp+y+EJx4HfYsnHKUUlscH0bgng4QJn1g5dQ=.ed25519~h0DFZbED9II5UuxGumlpIFw7fPvQjQVTCTOgp/G1NFI="
 Español Pub | [Planetary.social](https://planetary.social) | "espanol.planetary.pub:8008:@KpZ49dSM+wr73t8peJQWBLjAlENLG9yLdVBNv7PgatI=.ed25519~s7GLx7uJSllwh4HVB0v7DOY4f9YO1kPw7RvjGDnXe7I="
 Паб-сервер для говорящих на русском языке | [Planetary.social](https://planetary.social) | "russian-language.planetary.pub:8008:@EmJzXv/EZrAuGS1UNpH07AVz908sGckRaX38BxVgA+0=.ed25519~Sq5cxugjyL3r2VdV2uoT4nG6fqMiws5f9xivqu12oQI="
-Паб-сервер для украинских спикеров | [Planetary.social](https://planetary.social) | "ukrainian-language.planetary.pub:8008:@pDcdMNVFSDW43XAcsU4WHumId54h4mQi5y8z9FDGyqM=.ed25519~g4Yt3Br+1rUE8xMnjGFKCehbrXJ89NkRJ6CCAibLpJU="
+Паб-сервер для україномовних | [Planetary.social](https://planetary.social) | "ukrainian-language.planetary.pub:8008:@pDcdMNVFSDW43XAcsU4WHumId54h4mQi5y8z9FDGyqM=.ed25519~g4Yt3Br+1rUE8xMnjGFKCehbrXJ89NkRJ6CCAibLpJU="
 
 *Note: If a pub follows over 499 people, please move it down to the "Very big pubs" list below*
 
