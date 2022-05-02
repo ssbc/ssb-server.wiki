@@ -24,9 +24,8 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
-|[FreeSocial](https://freesocial.co) | [@Jarland](https://github.com/mxroute) | 
-`pub.freesocial.co:8008:@ofYKOy2p9wsaxV73GqgOyh6C6nRGFM5FyciQyxwBd6A=.ed25519~ye9Z808S3KPQsV0MWr1HL0/Sh8boSEwW+ZK+8x85u9w=` |
-|[nnix.io](https://nnix.io) | [@d](https://merveilles.town/@d) | [Invite Yourself Here](https://nnix.io/create-invite) |
+|[FreeSocial](https://freesocial.co) | [@Jarland](https://github.com/mxroute) | "pub.freesocial.co:8008:@ofYKOy2p9wsaxV73GqgOyh6C6nRGFM5FyciQyxwBd6A=.ed25519~ye9Z808S3KPQsV0MWr1HL0/Sh8boSEwW+ZK+8x85u9w=" |
+| [nnix.io](https://nnix.io) | [@d](https://merveilles.town/@d) | [Invite Yourself Here](https://nnix.io/create-invite) |
 Crypto Pub | [Planetary.social](https://planetary.social) | "crypto.planetary.pub:8008:@CBaNGA3MPZHPKo4gvrZsTCCV3DUgydmPnwK0UDRRbqQ=.ed25519~sGQ1aP56Kq5XhzI8KK7njn+Dexxggr3IVRt0ro5v7NA="
 FLOSS Pub | [Planetary.social](https://planetary.social) | "floss.planetary.pub:8008:@uHqyTLo/JwapDh+ryXKe0VyBMS7eqt0YEKwvUathiS8=.ed25519~Jukp9cJPKm48ZRJjZniL8HdD/shj8LxpCDOcm8vZq0g="
 Gardening Pub | [Planetary.social](https://planetary.social) | "gardening.planetary.pub:8008:@1ZA2K/bPs41o4EJ1gAVVNGGj0WAB6laJC2AOJbdBrmM=.ed25519~YQDLvuCCtDdWMLpUIqIpIGU9HH7gNviCyJqAViB5zk8="
