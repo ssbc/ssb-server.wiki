@@ -35,6 +35,12 @@ Cooking Pub | [Planetary.social](https://planetary.social) | "cooking.planetary.
 Español Pub | [Planetary.social](https://planetary.social) | "espanol.planetary.pub:8008:@KpZ49dSM+wr73t8peJQWBLjAlENLG9yLdVBNv7PgatI=.ed25519~s7GLx7uJSllwh4HVB0v7DOY4f9YO1kPw7RvjGDnXe7I="
 Паб-сервер для говорящих на русском языке | [Planetary.social](https://planetary.social) | "russian-language.planetary.pub:8008:@EmJzXv/EZrAuGS1UNpH07AVz908sGckRaX38BxVgA+0=.ed25519~Sq5cxugjyL3r2VdV2uoT4nG6fqMiws5f9xivqu12oQI="
 Паб-сервер для україномовних | [Planetary.social](https://planetary.social) | "ukrainian-language.planetary.pub:8008:@pDcdMNVFSDW43XAcsU4WHumId54h4mQi5y8z9FDGyqM=.ed25519~g4Yt3Br+1rUE8xMnjGFKCehbrXJ89NkRJ6CCAibLpJU="
+中文 | [Planetary.social](https://planetary.social) | "chinese-language.planetary.pub:8008:@L1LEmI49J3lzKUy6XPkh9/6ci+Cc8JlUIGg8inzWaVo=.ed25519~LMWjK1qWd0MryvrkrMhSY746OuhRMf94tzQuZ+HdVQk=
+--
+
+
+</div><div id="wiki-footer" class="mt-5 Link--muted wiki-footer" style="box-sizing: border-box; color: var(--color-fg-muted)  !important; margin-top: 32px !important; font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><br class="Apple-interchange-newline">"
+
 
 *Note: If a pub follows over 499 people, please move it down to the "Very big pubs" list below*
 
