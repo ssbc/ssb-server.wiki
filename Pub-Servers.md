@@ -62,9 +62,6 @@ You'll need to contact the owners of these pubs for an invite.
 |[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
 |`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~93QhY7Kj3BeunSrMGrvGwtEMn7q2bHKKhb79hAnrnzQ=`|
 
-## Full Pubs - At Member Capacity
-- :butterfly: [ssb.learningsocieties.org](http://ssb.learningsocieties.org/), run by [Ivar](mailto:ssb@learningsocieties.org)
-
 ## Inactive pubs
 
 |Pub Name|Operator|Invite Code|
