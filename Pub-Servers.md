@@ -36,7 +36,7 @@ Español Pub | [Planetary.social](https://planetary.social) | `espanol.planetary
 Паб-сервер для говорящих на русском языке | [Planetary.social](https://planetary.social) | `russian-language.planetary.pub:8008:@EmJzXv/EZrAuGS1UNpH07AVz908sGckRaX38BxVgA+0=.ed25519~Sq5cxugjyL3r2VdV2uoT4nG6fqMiws5f9xivqu12oQI=`
 Паб-сервер для україномовних | [Planetary.social](https://planetary.social) | `ukrainian-language.planetary.pub:8008:@pDcdMNVFSDW43XAcsU4WHumId54h4mQi5y8z9FDGyqM=.ed25519~g4Yt3Br+1rUE8xMnjGFKCehbrXJ89NkRJ6CCAibLpJU=`
 中文 | [Planetary.social](https://planetary.social) | `chinese-language.planetary.pub:8008:@L1LEmI49J3lzKUy6XPkh9/6ci+Cc8JlUIGg8inzWaVo=.ed25519~LMWjK1qWd0MryvrkrMhSY746OuhRMf94tzQuZ+HdVQk=`
-francaise | [Planetary.social](https://planetary.social) | <sub>`francaise.planetary.pub:8008:@yzbJcRdC7BGLumJohjlySD7zwgVgR8udpFzAUK5/ptw=.ed25519~i34wbWgr+bsIdf0uLTABxekybDJEZu8EBPEg9FrN90w=`</sub>
+francaise | [Planetary.social](https://planetary.social) | `francaise.planetary.pub:8008:@yzbJcRdC7BGLumJohjlySD7zwgVgR8udpFzAUK5/ptw=.ed25519~i34wbWgr+bsIdf0uLTABxekybDJEZu8EBPEg9FrN90w=`
 
 
 *Note: If a pub follows over 499 people, please move it down to the "Very big pubs" list below*
