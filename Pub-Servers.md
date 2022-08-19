@@ -24,19 +24,19 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
-|[FreeSocial](https://freesocial.co) | [@Jarland](https://github.com/mxroute) | "pub.freesocial.co:8008:@ofYKOy2p9wsaxV73GqgOyh6C6nRGFM5FyciQyxwBd6A=.ed25519~ye9Z808S3KPQsV0MWr1HL0/Sh8boSEwW+ZK+8x85u9w=" |
-Queer.Family | [Planetary.social](https://planetary.social) | "queer.family:8008:@nnAMmrhLfy54wkYSgAZWK4fBg/b/83YjilPk5JfNzXM=.ed25519~kxCY33m5QNMnLbJ0pkHHUaWdRyANTlS4gaISXN2D3x0="
-Crypto Pub | [Planetary.social](https://planetary.social) | "crypto.planetary.pub:8008:@CBaNGA3MPZHPKo4gvrZsTCCV3DUgydmPnwK0UDRRbqQ=.ed25519~sGQ1aP56Kq5XhzI8KK7njn+Dexxggr3IVRt0ro5v7NA="
-FLOSS Pub | [Planetary.social](https://planetary.social) | "floss.planetary.pub:8008:@uHqyTLo/JwapDh+ryXKe0VyBMS7eqt0YEKwvUathiS8=.ed25519~Jukp9cJPKm48ZRJjZniL8HdD/shj8LxpCDOcm8vZq0g="
-Gardening Pub | [Planetary.social](https://planetary.social) | "gardening.planetary.pub:8008:@1ZA2K/bPs41o4EJ1gAVVNGGj0WAB6laJC2AOJbdBrmM=.ed25519~YQDLvuCCtDdWMLpUIqIpIGU9HH7gNviCyJqAViB5zk8="
-Poetry Pub | [Planetary.social](https://planetary.social) | "poetry.planetary.pub:8008:@FBH3fASAJ3aJtzHL7nDg86HiuCjAKSljzXAIhlZqnFw=.ed25519~kZ7UsBwtwJx0HkfJBI5AFURGfWdwwJHRWaYTcsvSO/M="
-Mushroom Pub | [Planetary.social](https://planetary.social) | "fungi.planetary.pub:8008:@ULtTfklxd39BtkQs97OwKRm1vncQHc/foySwTPErkwg=.ed25519~u986XUj7bYdRNag6tfNdfSQmvlsX1GihwecfZHjubH8="
-Cooking Pub | [Planetary.social](https://planetary.social) | "cooking.planetary.pub:8008:@8oxL9ddFp+y+EJx4HfYsnHKUUlscH0bgng4QJn1g5dQ=.ed25519~h0DFZbED9II5UuxGumlpIFw7fPvQjQVTCTOgp/G1NFI="
-Español Pub | [Planetary.social](https://planetary.social) | "espanol.planetary.pub:8008:@KpZ49dSM+wr73t8peJQWBLjAlENLG9yLdVBNv7PgatI=.ed25519~s7GLx7uJSllwh4HVB0v7DOY4f9YO1kPw7RvjGDnXe7I="
-Паб-сервер для говорящих на русском языке | [Planetary.social](https://planetary.social) | "russian-language.planetary.pub:8008:@EmJzXv/EZrAuGS1UNpH07AVz908sGckRaX38BxVgA+0=.ed25519~Sq5cxugjyL3r2VdV2uoT4nG6fqMiws5f9xivqu12oQI="
-Паб-сервер для україномовних | [Planetary.social](https://planetary.social) | "ukrainian-language.planetary.pub:8008:@pDcdMNVFSDW43XAcsU4WHumId54h4mQi5y8z9FDGyqM=.ed25519~g4Yt3Br+1rUE8xMnjGFKCehbrXJ89NkRJ6CCAibLpJU="
-中文 | [Planetary.social](https://planetary.social) | "chinese-language.planetary.pub:8008:@L1LEmI49J3lzKUy6XPkh9/6ci+Cc8JlUIGg8inzWaVo=.ed25519~LMWjK1qWd0MryvrkrMhSY746OuhRMf94tzQuZ+HdVQk=
-francaise | [Planetary.social](https://planetary.social) | "francaise.planetary.pub:8008:@yzbJcRdC7BGLumJohjlySD7zwgVgR8udpFzAUK5/ptw=.ed25519~i34wbWgr+bsIdf0uLTABxekybDJEZu8EBPEg9FrN90w="
+|[FreeSocial](https://freesocial.co) | [@Jarland](https://github.com/mxroute) | `pub.freesocial.co:8008:@ofYKOy2p9wsaxV73GqgOyh6C6nRGFM5FyciQyxwBd6A=.ed25519~ye9Z808S3KPQsV0MWr1HL0/Sh8boSEwW+ZK+8x85u9w=` |
+Queer.Family | [Planetary.social](https://planetary.social) | `queer.family:8008:@nnAMmrhLfy54wkYSgAZWK4fBg/b/83YjilPk5JfNzXM=.ed25519~kxCY33m5QNMnLbJ0pkHHUaWdRyANTlS4gaISXN2D3x0=`
+Crypto Pub | [Planetary.social](https://planetary.social) | `crypto.planetary.pub:8008:@CBaNGA3MPZHPKo4gvrZsTCCV3DUgydmPnwK0UDRRbqQ=.ed25519~sGQ1aP56Kq5XhzI8KK7njn+Dexxggr3IVRt0ro5v7NA=`
+FLOSS Pub | [Planetary.social](https://planetary.social) | `floss.planetary.pub:8008:@uHqyTLo/JwapDh+ryXKe0VyBMS7eqt0YEKwvUathiS8=.ed25519~Jukp9cJPKm48ZRJjZniL8HdD/shj8LxpCDOcm8vZq0g=`
+Gardening Pub | [Planetary.social](https://planetary.social) | `gardening.planetary.pub:8008:@1ZA2K/bPs41o4EJ1gAVVNGGj0WAB6laJC2AOJbdBrmM=.ed25519~YQDLvuCCtDdWMLpUIqIpIGU9HH7gNviCyJqAViB5zk8=`
+Poetry Pub | [Planetary.social](https://planetary.social) | `poetry.planetary.pub:8008:@FBH3fASAJ3aJtzHL7nDg86HiuCjAKSljzXAIhlZqnFw=.ed25519~kZ7UsBwtwJx0HkfJBI5AFURGfWdwwJHRWaYTcsvSO/M=`
+Mushroom Pub | [Planetary.social](https://planetary.social) | `fungi.planetary.pub:8008:@ULtTfklxd39BtkQs97OwKRm1vncQHc/foySwTPErkwg=.ed25519~u986XUj7bYdRNag6tfNdfSQmvlsX1GihwecfZHjubH8=`
+Cooking Pub | [Planetary.social](https://planetary.social) | `cooking.planetary.pub:8008:@8oxL9ddFp+y+EJx4HfYsnHKUUlscH0bgng4QJn1g5dQ=.ed25519~h0DFZbED9II5UuxGumlpIFw7fPvQjQVTCTOgp/G1NFI=`
+Español Pub | [Planetary.social](https://planetary.social) | `espanol.planetary.pub:8008:@KpZ49dSM+wr73t8peJQWBLjAlENLG9yLdVBNv7PgatI=.ed25519~s7GLx7uJSllwh4HVB0v7DOY4f9YO1kPw7RvjGDnXe7I=`
+Паб-сервер для говорящих на русском языке | [Planetary.social](https://planetary.social) | `russian-language.planetary.pub:8008:@EmJzXv/EZrAuGS1UNpH07AVz908sGckRaX38BxVgA+0=.ed25519~Sq5cxugjyL3r2VdV2uoT4nG6fqMiws5f9xivqu12oQI=`
+Паб-сервер для україномовних | [Planetary.social](https://planetary.social) | `ukrainian-language.planetary.pub:8008:@pDcdMNVFSDW43XAcsU4WHumId54h4mQi5y8z9FDGyqM=.ed25519~g4Yt3Br+1rUE8xMnjGFKCehbrXJ89NkRJ6CCAibLpJU=`
+中文 | [Planetary.social](https://planetary.social) | `chinese-language.planetary.pub:8008:@L1LEmI49J3lzKUy6XPkh9/6ci+Cc8JlUIGg8inzWaVo=.ed25519~LMWjK1qWd0MryvrkrMhSY746OuhRMf94tzQuZ+HdVQk=`
+francaise | [Planetary.social](https://planetary.social) | <sub>`francaise.planetary.pub:8008:@yzbJcRdC7BGLumJohjlySD7zwgVgR8udpFzAUK5/ptw=.ed25519~i34wbWgr+bsIdf0uLTABxekybDJEZu8EBPEg9FrN90w=`</sub>
 
 
 *Note: If a pub follows over 499 people, please move it down to the "Very big pubs" list below*
