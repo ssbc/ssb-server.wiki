@@ -23,7 +23,7 @@ The advantages are:
 * No concerns about hosting other people's data on the internet
 * The caveat is that you can only connect with accounts that are currently online in the same room. That said, you can still fetch the updates of an offline friend if another account online in the room also follows that offline friend.
 
-### Learn how to set up your own room: [https://github.com/staltz/ssb-room](https://github.com/staltz/ssb-room)
+### Learn how to set up your own room: [https://github.com/ssbc/go-ssb-room](go-ssb-room) or (deprecated) [https://github.com/staltz/ssb-room](ssb-room)
 
 # Public Rooms
 
