@@ -48,3 +48,8 @@ Room maintainer short-id: `@Bp5Z5TQKv6E`
 Public room to support connectivity of the Scuttleverse <br>
 Visit [ssb-room.j-serv.de](http://ssb-room.j-serv.de) <br>
 Room maintainer: `@+pY9goiTAmglEUMx+eXx2MpRExAY73C3RVGPy7QxrqQ=.ed25519`
+
+[**Techpriest Hub**](https://ssbroom.techpriesthub.xyz/) <br>
+Open invite room for people who want to try out SSB <br>
+Visit [ssbroom.techpriesthub.xyz](https://ssbroom.techpriesthub.xyz/) <br>
+Room maintainer: `@zyLRN2EcOS1sj66bSr7OF3/RtLeiOIPQv44/qgZHRxE=.ed25519`
