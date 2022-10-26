@@ -37,7 +37,7 @@ Español Pub | [Planetary.social](https://planetary.social) | `espanol.planetary
 Паб-сервер для україномовних | [Planetary.social](https://planetary.social) | `ukrainian-language.planetary.pub:8008:@pDcdMNVFSDW43XAcsU4WHumId54h4mQi5y8z9FDGyqM=.ed25519~g4Yt3Br+1rUE8xMnjGFKCehbrXJ89NkRJ6CCAibLpJU=`
 中文 | [Planetary.social](https://planetary.social) | `chinese-language.planetary.pub:8008:@L1LEmI49J3lzKUy6XPkh9/6ci+Cc8JlUIGg8inzWaVo=.ed25519~LMWjK1qWd0MryvrkrMhSY746OuhRMf94tzQuZ+HdVQk=`
 francaise | [Planetary.social](https://planetary.social) | `francaise.planetary.pub:8008:@yzbJcRdC7BGLumJohjlySD7zwgVgR8udpFzAUK5/ptw=.ed25519~i34wbWgr+bsIdf0uLTABxekybDJEZu8EBPEg9FrN90w=`
-|[La Plaza](https://solarnethub.com) | [SolarNET.HuB](https://solarnethub.com) |  `solarnethub.com:8008:@1wOEiCjJJ0nEs1OABUIV20valZ1LHUsfHJY/ivBoM8Y=.ed25519~/r4Z7VSML2zV1quwBdiyRy6e1j+CqDhagkbJOEbpc4g=`
+|[La Plaza](https://solarnethub.com/socialnet/engineering#snhla_plaza) | [SolarNET.HuB](https://solarnethub.com) |  `solarnethub.com:8008:@1wOEiCjJJ0nEs1OABUIV20valZ1LHUsfHJY/ivBoM8Y=.ed25519~/r4Z7VSML2zV1quwBdiyRy6e1j+CqDhagkbJOEbpc4g=`
 
 
 *Note: If a pub follows over 499 people, please move it down to the "Very big pubs" list below*
