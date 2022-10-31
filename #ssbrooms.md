@@ -53,3 +53,8 @@ Room maintainer: `@+pY9goiTAmglEUMx+eXx2MpRExAY73C3RVGPy7QxrqQ=.ed25519`
 Open invite room for people who want to try out SSB <br>
 Visit [ssbroom.techpriesthub.xyz](https://ssbroom.techpriesthub.xyz/) <br>
 Room maintainer: `@zyLRN2EcOS1sj66bSr7OF3/RtLeiOIPQv44/qgZHRxE=.ed25519`
+
+[**Koto Co-op Room**](https://room.kotocoop.org/) <br>
+Public room for anybody who is interested in contributing to achieve kinder and healthier sustainable world. <br>
+Visit [https://room.kotocoop.org/](https://room.kotocoop.org/) <br>
+Room maintainer: `@+FE4up8KDX4cSAoczOPcOsjV8o8w8Uws3qbX3wCF71M=.ed25519`
