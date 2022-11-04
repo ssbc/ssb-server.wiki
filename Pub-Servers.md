@@ -1,6 +1,10 @@
 This is an informal registry of pub servers. Please add your own pub if you start one!
 
-Some pubs have invite codes listed on this page, others on their own website, and others are private & require you to email / message the pub operator to get an invite code. Pubs marked by :money_with_wings: have invite codes for sale.
+Some pubs have invite codes listed on this page, others on their own website, and others are private & require you to email / message the pub operator to get an invite code. Pubs marked by :money_with_wings: have invite codes for sale. 
+
+## Consider a room instead!
+
+Most of the secure scuttlebutt is moving to use a room server instead of a pub because it provides a connection service without hosting of feeds and also can act as an identity server. So, leave the pub and [get a room](./%23ssbrooms).
 
 ## What is a pub?
 
