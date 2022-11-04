@@ -64,13 +64,13 @@ You'll need to contact the owners of these pubs for an invite.
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
 |`scuttle.us`|[@Ryan](https://keybase.io/ryan_singer)|`scuttle.us:8008:@WqcuCOIpLtXFRw/9vOAQJti8avTZ9vxT9rKrPo8qG6o=.ed25519~/ZUi9Chpl0g1kuWSrmehq2EwMQeV0Pd+8xw8XhWuhLE=`|
-|[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
-|`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~93QhY7Kj3BeunSrMGrvGwtEMn7q2bHKKhb79hAnrnzQ=`|
 
 ## Inactive pubs
 
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
+|[Scuttle Space](https://scuttle.space/) | [@guil-dot](https://github.com/guil-dot) | Visit [scuttle.space](https://scuttle.space/)|
+|`SSB PeerNet US-West`|[timjrobinson](https://github.com/timjrobinson)|`us-west.ssbpeer.net:8008:@MauI+NQ1dOg4Eo5NPs4OKxVQgWXMjlp5pjQ87CdRJtQ=.ed25519~93QhY7Kj3BeunSrMGrvGwtEMn7q2bHKKhb79hAnrnzQ=`|
 | [PicoPub](https://ssb-pub.picodevelopment.nl/) | [@HendrikPeter](@Bp5Z5TQKv6E/Y+QZn/3LiDWMPi63EP8MHsXZ4tiIb2w=.ed25519) | Replaced with room, Visit [picoroom.hendrikpeter.net](https://picoroom.hendrikpeter.net) |
 |`Ace's Pub`|[Ace](@rUntanbH1/pIEpkuTGVokZIl+8u7jBuroTVraNpu1cE=.ed25519)|`ssb.dweb.tools:8008:@eFg4A4PYVdzu6fwzP0Xl1Iuv7FIhqyaaVWUlIOFkAZo=.ed25519~Rxm5G0B42TV1VrQJwpqc7C2KUbg+mIq3W0TsqabkU2A=`|
 |`ssb.webcookies.pub`|[@kravietz](@6EIv2P7r5LF0DI6yt62e4Wg1ns1V/JsUZmhPv9p0YSw=.ed25519)|[ssb.webcookies.pub](https://ssb.webcookies.pub) (also on Yggdrasil [http://y.webcookies.pub](https://ssb.webcookies.pub/))|
