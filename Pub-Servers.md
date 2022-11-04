@@ -4,7 +4,7 @@ Some pubs have invite codes listed on this page, others on their own website, an
 
 ## Consider a room instead!
 
-Most of the secure scuttlebutt is moving to use a room server instead of a pub because it provides a connection service without hosting of feeds and also can act as an identity server. So, leave the pub and [get a room](./%23ssbrooms).
+Most of the secure scuttlebutt ecosystem is moving to use a room server instead of a pub because it provides a connection service without hosting of feeds and also can act as an identity server. So, leave the pub and [get a room](./%23ssbrooms).
 
 ## What is a pub?
 
