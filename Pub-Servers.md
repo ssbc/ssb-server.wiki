@@ -52,9 +52,6 @@ You'll need to contact the owners of these pubs for an invite.
 
 |Pub Name|Operator|Contact|
 |--------|--------|-------|
-|`many.butt.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
-|`one.butt.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
-|`ssb.mikey.nz`|[@dinosaur](https://dinosaur.is)|mikey@enspiral.com|
 |:money_with_wings: [ssb.celehner.com](https://ssb.celehner.com/)|[@cel](@f/6sQ6d2CMxRUhLpspgGIulDxDCwYD7DzFzPNr7u5AU=.ed25519)|cel@celehner.com|
 
 ## Very big pubs
