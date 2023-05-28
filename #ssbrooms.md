@@ -58,8 +58,3 @@ Room maintainer: `@zyLRN2EcOS1sj66bSr7OF3/RtLeiOIPQv44/qgZHRxE=.ed25519`
 Public room for anybody who is interested in contributing to achieve kinder and healthier sustainable world. <br>
 Visit [https://room.kotocoop.org/](https://room.kotocoop.org/) <br>
 Room maintainer: `@+FE4up8KDX4cSAoczOPcOsjV8o8w8Uws3qbX3wCF71M=.ed25519`
-
-[**Cat Lovers Room**](https://ciechom.synology.me/) <br>
-Public room for people who love cats.<br>
-Visit [https://ciechom.synology.me/](https://ciechom.synology.me/) <br>
-Room maintainer: '@c0X7H3lyH9DP2xioCml7m5vz2sbsPOTL5ghiuYNwvm4=.ed25519'
