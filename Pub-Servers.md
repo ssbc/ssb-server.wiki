@@ -29,7 +29,6 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
 |[FreeSocial](https://freesocial.co) | [@Jarland](https://github.com/mxroute) | `pub.freesocial.co:8008:@ofYKOy2p9wsaxV73GqgOyh6C6nRGFM5FyciQyxwBd6A=.ed25519~ye9Z808S3KPQsV0MWr1HL0/Sh8boSEwW+ZK+8x85u9w=` |
-|[La Plaza](https://solarnethub.com/socialnet/engineering#snhla_plaza) | [SolarNET.HuB](https://solarnethub.com) |  `solarnethub.com:8008:@1wOEiCjJJ0nEs1OABUIV20valZ1LHUsfHJY/ivBoM8Y=.ed25519~/r4Z7VSML2zV1quwBdiyRy6e1j+CqDhagkbJOEbpc4g=`
 
 
 
@@ -50,6 +49,7 @@ You'll need to contact the owners of these pubs for an invite.
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
 |`scuttle.us`|[@Ryan](https://keybase.io/ryan_singer)|`scuttle.us:8008:@WqcuCOIpLtXFRw/9vOAQJti8avTZ9vxT9rKrPo8qG6o=.ed25519~/ZUi9Chpl0g1kuWSrmehq2EwMQeV0Pd+8xw8XhWuhLE=`|
+|[La Plaza](https://wiki.solarnethub.com/socialnet/engineering#snhla_plaza) | [SolarNET.HuB](https://solarnethub.com) |  `solarnethub.com:8008:@1wOEiCjJJ0nEs1OABUIV20valZ1LHUsfHJY/ivBoM8Y=.ed25519~/r4Z7VSML2zV1quwBdiyRy6e1j+CqDhagkbJOEbpc4g=`
 
 ## Inactive pubs
 
