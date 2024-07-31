@@ -29,7 +29,7 @@ It tells your client / local peer how to find the pub (`foo.bar.co.nz:8009`) and
 |Pub Name|Operator|Invite Code|
 |--------|--------|-----------|
 |[FreeSocial](https://freesocial.co) | [@Jarland](https://github.com/mxroute) | `pub.freesocial.co:8008:@ofYKOy2p9wsaxV73GqgOyh6C6nRGFM5FyciQyxwBd6A=.ed25519~ye9Z808S3KPQsV0MWr1HL0/Sh8boSEwW+ZK+8x85u9w=` |
-|gimonchiks pub | @gimonchik:gimonchik.ru | `gimonchik.ru` |
+|gimonchiks pub | @gimonchik:gimonchik.ru | [gimonchiks room](gimonchik.ru) |
 
 
 *Note: If a pub follows over 499 people, please move it down to the "Very big pubs" list below*
