@@ -58,3 +58,8 @@ Room maintainer: `@zyLRN2EcOS1sj66bSr7OF3/RtLeiOIPQv44/qgZHRxE=.ed25519`
 Public room for anybody who is interested in contributing to achieve kinder and healthier sustainable world. <br>
 Visit [https://room.kotocoop.org/](https://room.kotocoop.org/) <br>
 Room maintainer: `@+FE4up8KDX4cSAoczOPcOsjV8o8w8Uws3qbX3wCF71M=.ed25519`
+
+
+## Tildefriends Room DNS
+Cory (@s2DHBioEVOCxLclhB9teO+gRTeRswlj8X7h5l4KH7gQ=.ed25519) maintains a list of public ssb rooms in a DNS TXT Record at seeds.tildefriends.net <br>
+You can get it using `host -a -t TXT seeds.tildefriends.net` on linux.
